@@ -7126,6 +7126,451 @@
         "融资、估值与风险": 34.6,
         "综合": 75.6
       }
+    },
+    {
+      "date": "2026-11-30",
+      "week": "2026-W49",
+      "generated_at": "2026-11-30 12:10 +08",
+      "errors": [
+        "TSMC官网自动访问失败（HTTPError）；使用截至2026-07-31的官方已核验回退值"
+      ],
+      "carried_forward": [],
+      "gpu": {
+        "captured_at": "2026-11-29",
+        "provider_count": 8,
+        "plan_count": 134,
+        "relevant_rows": [
+          {
+            "provider": "DigitalOcean",
+            "model": "H100",
+            "gpu_count": 1,
+            "per_gpu_hour": 4.41
+          },
+          {
+            "provider": "DigitalOcean",
+            "model": "H100",
+            "gpu_count": 8,
+            "per_gpu_hour": 4.41
+          },
+          {
+            "provider": "Atlantic.Net",
+            "model": "H100NVL",
+            "gpu_count": 1,
+            "per_gpu_hour": 3.941
+          },
+          {
+            "provider": "DigitalOcean",
+            "model": "H200",
+            "gpu_count": 1,
+            "per_gpu_hour": 4.47
+          },
+          {
+            "provider": "DigitalOcean",
+            "model": "H200",
+            "gpu_count": 8,
+            "per_gpu_hour": 4.47
+          },
+          {
+            "provider": "DigitalOcean",
+            "model": "MI300X",
+            "gpu_count": 1,
+            "per_gpu_hour": 2.59
+          },
+          {
+            "provider": "DigitalOcean",
+            "model": "MI300X",
+            "gpu_count": 8,
+            "per_gpu_hour": 2.59
+          },
+          {
+            "provider": "Latitude",
+            "model": "NVIDIA H100 80GB",
+            "gpu_count": 1,
+            "per_gpu_hour": 3.37
+          },
+          {
+            "provider": "Latitude",
+            "model": "NVIDIA HGX B300",
+            "gpu_count": 8,
+            "per_gpu_hour": 16.0
+          }
+        ],
+        "h100_median": 4.1754999999999995,
+        "h100_min": 3.37,
+        "h100_max": 4.41,
+        "window_start": "2026-05-11",
+        "window_end": "2026-11-29",
+        "all_plan_median": 3.342,
+        "all_plan_window_change": 20.86799276672695
+      },
+      "tsmc": {
+        "latest": {
+          "as_of": "2026-07-31",
+          "month": "Jul.",
+          "month_no": 7,
+          "revenue_twd_m": 467580,
+          "yoy": 44.7,
+          "source_url": "https://investor.tsmc.com/schinese/monthly-revenue/2026"
+        },
+        "series": [],
+        "status": "official_dated_fallback",
+        "source_url": "https://investor.tsmc.com/schinese/monthly-revenue/2026",
+        "warning": "TSMC官网自动访问失败（HTTPError）；使用截至2026-07-31的官方已核验回退值"
+      },
+      "openrouter": {
+        "model_count": 474,
+        "provider_count": 61,
+        "million_context_count": 225,
+        "free_model_count": 13,
+        "median_input_per_million": 0.5,
+        "median_output_per_million": 2.09
+      },
+      "huggingface": {
+        "sample_count": 100,
+        "top100_downloads": 1246486690.0,
+        "median_downloads": 5873176.5,
+        "top100_likes": 184381.0,
+        "top": [
+          {
+            "id": "sentence-transformers/all-MiniLM-L6-v2",
+            "downloads": 159903020,
+            "likes": 6224
+          },
+          {
+            "id": "argmaxinc/whisperkit-coreml",
+            "downloads": 109093985,
+            "likes": 280
+          },
+          {
+            "id": "autogluon/chronos-2",
+            "downloads": 68884288,
+            "likes": 106
+          },
+          {
+            "id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+            "downloads": 52687942,
+            "likes": 463
+          },
+          {
+            "id": "BAAI/bge-small-en-v1.5",
+            "downloads": 42309414,
+            "likes": 689
+          }
+        ]
+      },
+      "github": [
+        {
+          "repo": "huggingface/transformers",
+          "stars": 169398,
+          "forks": 35342,
+          "open_issues": 1255,
+          "pushed_at": "2026-11-30T03:13:17Z",
+          "source": "api"
+        },
+        {
+          "repo": "ollama/ollama",
+          "stars": 188557,
+          "forks": 19288,
+          "open_issues": 4860,
+          "pushed_at": "2026-11-29T18:03:39Z",
+          "source": "api"
+        },
+        {
+          "repo": "vllm-project/vllm",
+          "stars": 97862,
+          "forks": 25478,
+          "open_issues": 11413,
+          "pushed_at": "2026-11-30T03:03:25Z",
+          "source": "api"
+        },
+        {
+          "repo": "ggml-org/llama.cpp",
+          "stars": 136660,
+          "forks": 26280,
+          "open_issues": 2721,
+          "pushed_at": "2026-11-30T01:40:18Z",
+          "source": "api"
+        },
+        {
+          "repo": "langchain-ai/langchain",
+          "stars": 150164,
+          "forks": 25208,
+          "open_issues": 792,
+          "pushed_at": "2026-11-29T08:16:46Z",
+          "source": "api"
+        },
+        {
+          "repo": "open-webui/open-webui",
+          "stars": 159832,
+          "forks": 23191,
+          "open_issues": 388,
+          "pushed_at": "2026-11-27T16:00:01Z",
+          "source": "api"
+        },
+        {
+          "repo": "NVIDIA/TensorRT-LLM",
+          "stars": 15159,
+          "forks": 2978,
+          "open_issues": 2076,
+          "pushed_at": "2026-11-30T04:08:43Z",
+          "source": "api"
+        },
+        {
+          "repo": "modelcontextprotocol/servers",
+          "stars": 92363,
+          "forks": 12007,
+          "open_issues": 31,
+          "pushed_at": "2026-11-27T10:34:05Z",
+          "source": "api"
+        }
+      ],
+      "market": [
+        {
+          "symbol": "SMH",
+          "close": 440.05999755859375,
+          "week_change": -1.6581776270585324,
+          "month_change": -22.47960772866143,
+          "currency": "USD"
+        },
+        {
+          "symbol": "SOXX",
+          "close": 134.07000732421875,
+          "week_change": -2.812605806348212,
+          "month_change": -22.939412221748324,
+          "currency": "USD"
+        },
+        {
+          "symbol": "CHAT",
+          "close": 65.61000061035156,
+          "week_change": -2.0600049222636585,
+          "month_change": -21.208114260426512,
+          "currency": "USD"
+        },
+        {
+          "symbol": "BOTZ",
+          "close": 30.260000228881836,
+          "week_change": 4.344828375454601,
+          "month_change": -11.078456319865126,
+          "currency": "USD"
+        },
+        {
+          "symbol": "NVDA",
+          "close": 150.49000549316406,
+          "week_change": 3.0894710903010214,
+          "month_change": -30.12814463671075,
+          "currency": "USD"
+        },
+        {
+          "symbol": "MSFT",
+          "close": 492.8500061035156,
+          "week_change": -1.0937149955776104,
+          "month_change": -7.186305900137791,
+          "currency": "USD"
+        },
+        {
+          "symbol": "AMZN",
+          "close": 254.1199951171875,
+          "week_change": -1.262773462975042,
+          "month_change": -0.18853533967825298,
+          "currency": "USD"
+        },
+        {
+          "symbol": "GOOGL",
+          "close": 274.9599914550781,
+          "week_change": 0.8435369185349817,
+          "month_change": -15.368284940178444,
+          "currency": "USD"
+        },
+        {
+          "symbol": "META",
+          "close": 628.9600219726562,
+          "week_change": 5.491270483764699,
+          "month_change": 2.68902871898018,
+          "currency": "USD"
+        },
+        {
+          "symbol": "TSM",
+          "close": 353.3399963378906,
+          "week_change": 0.3550228671650224,
+          "month_change": -19.60592739939775,
+          "currency": "USD"
+        },
+        {
+          "symbol": "MU",
+          "close": 646.9500122070312,
+          "week_change": -6.29888043575021,
+          "month_change": -34.201557615380985,
+          "currency": "USD"
+        },
+        {
+          "symbol": "VRT",
+          "close": 178.7100067138672,
+          "week_change": -3.3947773354322863,
+          "month_change": -26.438624797095923,
+          "currency": "USD"
+        },
+        {
+          "symbol": "MRVL",
+          "close": 140.5399932861328,
+          "week_change": 1.494902901120354,
+          "month_change": -44.15259420036243,
+          "currency": "USD"
+        },
+        {
+          "symbol": "CEG",
+          "close": 238.10000610351562,
+          "week_change": -5.527116908007357,
+          "month_change": -7.7417783277648144,
+          "currency": "USD"
+        }
+      ],
+      "sec": [
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft",
+          "cik": "0000789019",
+          "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+          "revenue": 92279000000,
+          "revenue_end": "2026-09-30",
+          "revenue_days": 91,
+          "revenue_yoy": 18.804475171552525,
+          "capex": 39367000000,
+          "capex_end": "2026-09-30",
+          "capex_days": 91,
+          "capex_yoy": 102.98545942043931,
+          "inventory": 1835000000,
+          "inventory_end": "2026-09-30",
+          "inventory_change": 31.352899069434503
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet",
+          "cik": "0001652044",
+          "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+          "revenue": 127577000000,
+          "revenue_end": "2026-09-30",
+          "revenue_days": 91,
+          "revenue_yoy": 24.652648857796102,
+          "capex": 131953000000,
+          "capex_end": "2026-09-30",
+          "capex_days": 272,
+          "capex_yoy": 107.486319894333,
+          "inventory": 13308000000,
+          "inventory_end": "2026-09-30",
+          "inventory_change": 33.19987989190272
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon",
+          "cik": "0001018724",
+          "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+          "revenue": 201944000000,
+          "revenue_end": "2026-09-30",
+          "revenue_days": 91,
+          "revenue_yoy": 12.085874928539319,
+          "capex": null,
+          "capex_end": null,
+          "capex_days": null,
+          "capex_yoy": null,
+          "inventory": 42632000000,
+          "inventory_end": "2026-09-30",
+          "inventory_change": 11.648858160486064
+        },
+        {
+          "ticker": "META",
+          "name": "Meta",
+          "cik": "0001326801",
+          "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+          "revenue": 64601000000,
+          "revenue_end": "2026-09-30",
+          "revenue_days": 91,
+          "revenue_yoy": 26.07041099098395,
+          "capex": 83055000000,
+          "capex_end": "2026-09-30",
+          "capex_days": 272,
+          "capex_yoy": 71.92804504429908,
+          "inventory": null,
+          "inventory_end": null,
+          "inventory_change": null
+        },
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA",
+          "cik": "0001045810",
+          "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+          "revenue": 96221000000,
+          "revenue_end": "2026-07-26",
+          "revenue_days": 90,
+          "revenue_yoy": 105.85114348672526,
+          "capex": null,
+          "capex_end": null,
+          "capex_days": null,
+          "capex_yoy": null,
+          "inventory": 31575000000,
+          "inventory_end": "2026-07-26",
+          "inventory_change": 22.397953250377945
+        },
+        {
+          "ticker": "MU",
+          "name": "Micron",
+          "cik": "0000723125",
+          "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
+          "revenue": 133188000000,
+          "revenue_end": "2026-09-03",
+          "revenue_days": 370,
+          "revenue_yoy": 256.3272513243084,
+          "capex": 30712000000,
+          "capex_end": "2026-09-03",
+          "capex_days": 370,
+          "capex_yoy": 93.68102415337076,
+          "inventory": 10372000000,
+          "inventory_end": "2026-09-03",
+          "inventory_change": 21.06921909653321
+        },
+        {
+          "ticker": "VRT",
+          "name": "Vertiv",
+          "cik": "0001674101",
+          "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001674101.json",
+          "revenue": 4312800000,
+          "revenue_end": "2026-09-30",
+          "revenue_days": 91,
+          "revenue_yoy": 61.17796546827117,
+          "capex": 425000000,
+          "capex_end": "2026-09-30",
+          "capex_days": 272,
+          "capex_yoy": 235.43804262036306,
+          "inventory": 3288400000,
+          "inventory_end": "2026-09-30",
+          "inventory_change": 30.35240020612835
+        },
+        {
+          "ticker": "MRVL",
+          "name": "Marvell",
+          "cik": "0001835632",
+          "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001835632.json",
+          "revenue": 2739300000,
+          "revenue_end": "2026-08-01",
+          "revenue_days": 90,
+          "revenue_yoy": 36.54852699267235,
+          "capex": 282400000,
+          "capex_end": "2026-08-01",
+          "capex_days": 181,
+          "capex_yoy": 69.8135898977751,
+          "inventory": 1360600000,
+          "inventory_end": "2026-08-01",
+          "inventory_change": -2.8767221072167892
+        }
+      ],
+      "scores": {
+        "算力供需": 68.0,
+        "云CapEx与订单": 82.2,
+        "硬件与基础设施": 89.1,
+        "应用与变现": 83.5,
+        "模型与开发生态": 77.7,
+        "融资、估值与风险": 37.3,
+        "综合": 75.8
+      }
     }
   ]
 }
