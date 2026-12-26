@@ -14,17 +14,7 @@
    - 导航请求（用户直接访问/刷新任意路径）离线且未命中缓存时，兜底返回
      缓存的 index.html——因为这是纯前端 hash 路由单页应用，任何路径都
      能由 index.html + app.js 正确渲染。 */
-<<<<<<< HEAD
-<<<<<<< HEAD
-const CACHE = 'pi-20261226234949';
-=======
-const CACHE = 'pi-20261226234949';
-=======
-const CACHE = 'pi-20261226234949';
-=======
-const CACHE = 'pi-20261226234949';
->>>>>>> d51b49b3f8858a37690937f861a5cacbe1a4430d
->>>>>>> 81af1c59a7fdf92b322b6bcad95eb67c2cc78fb6
+const CACHE = 'pi-20261227002443';
 const SHELL = [
   './',
   'index.html',
