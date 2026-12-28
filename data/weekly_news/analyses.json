@@ -13795,11 +13795,11 @@
     },
     "f62090a3468387fae82e": {
       "id": "f62090a3468387fae82e",
-      "summary": "公开摘要显示，《Where does balcony solar stand in your state?》主要讨论：This article was originally published on April 6, 2026, and last updated on Oct. 2, 2026. Balcony solar is one of the hottest ideas in renewable energy right now. Boosters say the systems — DIY kits that can be plugged right into a standard outlet — save users money without any need for subsidies, government…",
+      "summary": "公开摘要显示，《Where does balcony solar stand in your state?》主要讨论：This article was originally published on April 6, 2026, and last updated on Dec. 21, 2026. Balcony solar is one of the hottest ideas in renewable energy right now. Boosters say the systems — DIY kits that can be plugged right into a standard outlet — save users money without any need for subsidies, government…",
       "coreJudgment": "这条信息为能源/电网、政策/地缘提供了新的研究线索，但现有公开材料不足以形成强结论。",
       "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
       "evidence": [
-        "This article was originally published on April 6, 2026, and last updated on Oct. 2, 2026. Balcony solar is one of the hottest ideas in renewable energy right now. Boosters say the systems — DIY kits that can be plugged…"
+        "This article was originally published on April 6, 2026, and last updated on Dec. 21, 2026. Balcony solar is one of the hottest ideas in renewable energy right now. Boosters say the systems — DIY kits that can be plugged…"
       ],
       "beneficiaries": [],
       "pressures": [],
@@ -13813,8 +13813,8 @@
       "stance": "中性",
       "confidence": "低",
       "basis": "公开正文",
-      "inputHash": "eda1fcf0fa33e38e0c32",
-      "generatedAt": "2026-10-05T05:23:26Z",
+      "inputHash": "a40a377ca33a08347e95",
+      "generatedAt": "2026-12-28T05:57:15Z",
       "provider": "extractive",
       "model": "source-grounded-v1"
     },
@@ -83236,8 +83236,8 @@
       "stance": "中性",
       "confidence": "低",
       "basis": "公开正文",
-      "inputHash": "e0002b8413b320f41ac8",
-      "generatedAt": "2026-12-21T05:14:49Z",
+      "inputHash": "a014b440c4e8c9ab1293",
+      "generatedAt": "2026-12-28T05:57:15Z",
       "provider": "extractive",
       "model": "source-grounded-v1"
     },
@@ -83986,8 +83986,8 @@
       "stance": "中性",
       "confidence": "低",
       "basis": "公开正文",
-      "inputHash": "70404f4003f09d43e887",
-      "generatedAt": "2026-12-21T05:14:49Z",
+      "inputHash": "595dfd5a29cd7ea95765",
+      "generatedAt": "2026-12-28T05:57:15Z",
       "provider": "extractive",
       "model": "source-grounded-v1"
     },
@@ -89336,8 +89336,8 @@
       "stance": "中性",
       "confidence": "低",
       "basis": "公开正文",
-      "inputHash": "7b5cc729f4875a8ce002",
-      "generatedAt": "2026-12-21T05:14:48Z",
+      "inputHash": "933c9fb38631792c4030",
+      "generatedAt": "2026-12-28T05:57:14Z",
       "provider": "extractive",
       "model": "source-grounded-v1"
     },
@@ -94590,7 +94590,3707 @@
       "generatedAt": "2026-12-21T05:14:52Z",
       "provider": "extractive",
       "model": "source-grounded-v1"
+    },
+    "b42e06f05451c56d1825": {
+      "id": "b42e06f05451c56d1825",
+      "summary": "公开摘要显示，《Chip Industry Technical Paper Roundup: Dec. 23》主要讨论：Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup: Dec. 23 appeared first on Semiconductor Engineering .",
+      "coreJudgment": "这条信息为AI模型、算力/芯片、先进封装提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注产能、良率、先进封装、存储瓶颈与供应商议价权。",
+      "evidence": [
+        "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "订单与产能利用率",
+        "良率、交付周期和单位成本"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "a97e5965f0cfda91f61c",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "4c25409c912c962ed409": {
+      "id": "4c25409c912c962ed409",
+      "summary": "公开摘要显示，《2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply》主要讨论：TSMC is ending 2026 with a record share of contract chipmaking and more demand than it can meet. Samsung Electronics has turned a landmark Tesla order into a broader 2nm pipeline, while Intel has found its clearest foundry opening in advanced packaging.",
+      "coreJudgment": "这条信息为INTC、TSM、TSLA提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "TSMC is ending 2026 with a record share of contract chipmaking and more demand than it can meet. Samsung Electronics has turned a landmark Tesla order into a broader 2nm pipeline, while Intel has found its clearest…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "e3beba0a46c4b3e39687",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "c5eb881156a94a2222de": {
+      "id": "c5eb881156a94a2222de",
+      "summary": "公开摘要显示，《Japanese researchers develop TSV-free memory stacking to cut AI chip costs》主要讨论：Researchers at the University of Tokyo have demonstrated a 48-die memory stacking technology that could lower artificial intelligence (AI) chip costs by allowing standard DRAM dies to be used in high-bandwidth memory (HBM) applications.",
+      "coreJudgment": "这条信息为INTC提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Researchers at the University of Tokyo have demonstrated a 48-die memory stacking technology that could lower artificial intelligence (AI) chip costs by allowing standard DRAM dies to be used in high-bandwidth memory…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "852d8d7400bba285a33e",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "b5aecb2517e6d53768d7": {
+      "id": "b5aecb2517e6d53768d7",
+      "summary": "公开摘要显示，《Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges》主要讨论：This week’s coverage focused on intensifying competition and constraints across the AI semiconductor supply chain. Intel is expanding design services, reallocating Intel 3 capacity and developing packaging and custom-silicon businesses, while China’s AI chip sector faces tighter access to TSMC, SMIC bottlenecks, limited HBM and advanced packaging. TSMC…",
+      "coreJudgment": "这条信息为INTC、TSM、ASML提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "This week’s coverage focused on intensifying competition and constraints across the AI semiconductor supply chain. Intel is expanding design services, reallocating Intel 3 capacity and developing packaging and…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "000400cb9289b7a4295f",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "86b524326e44b4b89cd4": {
+      "id": "86b524326e44b4b89cd4",
+      "summary": "公开摘要显示，《Athemaster expects 2026 revenue to grow up to 90% as AI drives data platform demand》主要讨论：Taiwanese data and AI services provider Athemaster expects its 2026 revenue to grow by up to 90% from a year earlier, with overall gross margin above 40%, as customers in finance, semiconductors, telecommunications, and manufacturing have launched data platform rebuilding or expansion projects since 2025 amid accelerating enterprise AI adoption.",
+      "coreJudgment": "这条信息为AI模型、算力/芯片、亚洲供应链提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Taiwanese data and AI services provider Athemaster expects its 2026 revenue to grow by up to 90% from a year earlier, with overall gross margin above 40%, as customers in finance, semiconductors, telecommunications, and…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "be47ca35207d17cc6777",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "57c0ec494735af07fdee": {
+      "id": "57c0ec494735af07fdee",
+      "summary": "公开摘要显示，《Commentary: China's rare-earth leverage could complicate TSMC's US expansion under MATCH Act》主要讨论：The US Congress is moving to pass the Multilateral Alignment of Technology Controls on Hardware Act (MATCH Act). The bill would further restrict China's access to advanced semiconductor equipment and require allies such as the Netherlands and Japan to fall in line. That would turn US-led export controls into a more tightly coordinated multinational effort…",
+      "coreJudgment": "这条信息为TSM提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "The US Congress is moving to pass the Multilateral Alignment of Technology Controls on Hardware Act (MATCH Act). The bill would further restrict China's access to advanced semiconductor equipment and require allies such…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "e537171169a04667e79a",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "18194af71ccaf52258d6": {
+      "id": "18194af71ccaf52258d6",
+      "summary": "公开摘要显示，《Samsung set to retake DRAM lead as China's CXMT gains ground》主要讨论：Samsung Electronics is set to reclaim its position as the world's largest DRAM supplier by annual revenue in 2026, a year after losing the lead to SK Hynix, while China's ChangXin Memory Technologies (CXMT) is expected to increase its market share to 9% from 6%.",
+      "coreJudgment": "这条信息为HBM/存储、半导体制造、中国科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Samsung Electronics is set to reclaim its position as the world's largest DRAM supplier by annual revenue in 2026, a year after losing the lead to SK Hynix, while China's ChangXin Memory Technologies (CXMT) is expected…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "54e9c716ddc8397914c7",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "b4dd3aa6601764cafda7": {
+      "id": "b4dd3aa6601764cafda7",
+      "summary": "公开摘要显示，《Wistron expands AI server footprint with NT$22.3B investment》主要讨论：Wistron's board approved strategic investments and capex totaling about NT$22.34 billion (about US$674.6 million) on December 18, mainly to expand AI server capacity at sites in Taiwan, the US, Mexico and Vietnam.",
+      "coreJudgment": "这条信息为AI模型、云/数据中心、亚洲供应链提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Wistron's board approved strategic investments and capex totaling about NT$22.34 billion (about US$674.6 million) on December 18, mainly to expand AI server capacity at sites in Taiwan, the US, Mexico and Vietnam."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "15bbe5c7b65dd0f2aa9a",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "0876f62ad6034b579b10": {
+      "id": "0876f62ad6034b579b10",
+      "summary": "公开摘要显示，《Blog Review: Dec. 23》主要讨论：Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
+      "coreJudgment": "这条信息为AI模型、算力/芯片、先进封装提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注产能、良率、先进封装、存储瓶颈与供应商议价权。",
+      "evidence": [
+        "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering ."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "订单与产能利用率",
+        "良率、交付周期和单位成本"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "f0d312c2ddbcc129d508",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "d3bbce46b378e21fd370": {
+      "id": "d3bbce46b378e21fd370",
+      "summary": "公开摘要显示，《A Link Is Not Architecture》主要讨论：Why multi-die systems need more than die-to-die connectivity. The post A Link Is Not Architecture appeared first on Semiconductor Engineering .",
+      "coreJudgment": "这条信息为算力/芯片提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注产能、良率、先进封装、存储瓶颈与供应商议价权。",
+      "evidence": [
+        "Why multi-die systems need more than die-to-die connectivity. The post A Link Is Not Architecture appeared first on Semiconductor Engineering ."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "订单与产能利用率",
+        "良率、交付周期和单位成本"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "a537e4bec11a638dba0f",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "282e6325537e4d0e47bd": {
+      "id": "282e6325537e4d0e47bd",
+      "summary": "公开摘要显示，《Mistral's new models developed with Nvidia lead open-weight rankings outside China》主要讨论：French AI startup Mistral AI has launched two Mistral 5 models developed with Nvidia, pitching them on performance, low cost and cyber defense as it steps up competition with Chinese and US AI developers.",
+      "coreJudgment": "这条信息为NVDA提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "French AI startup Mistral AI has launched two Mistral 5 models developed with Nvidia, pitching them on performance, low cost and cyber defense as it steps up competition with Chinese and US AI developers."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "311671c41fe97c8c7f4c",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "2691f8ee6296561bba2f": {
+      "id": "2691f8ee6296561bba2f",
+      "summary": "公开摘要显示，《Samsung, SK Hynix face shortage of Japanese chip equipment parts》主要讨论：Samsung Electronics is reportedly evaluating alternatives to mass flow controllers (MFCs) made by Japan's Horiba, while SK Hynix is seeking additional supplies from the company, as component shortages threaten semiconductor equipment deliveries in 2027.",
+      "coreJudgment": "这条信息为算力/芯片、HBM/存储、半导体制造提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Samsung Electronics is reportedly evaluating alternatives to mass flow controllers (MFCs) made by Japan's Horiba, while SK Hynix is seeking additional supplies from the company, as component shortages threaten…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "aa222f63a3ed20f623f9",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "0fac11dd47e7ea93d75c": {
+      "id": "0fac11dd47e7ea93d75c",
+      "summary": "公开摘要显示，《ADEPT FV in the AI Era: Who Checks the Proof Statement?》主要讨论：AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
+      "coreJudgment": "这条信息为AI模型、算力/芯片提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注产能、良率、先进封装、存储瓶颈与供应商议价权。",
+      "evidence": [
+        "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "订单与产能利用率",
+        "良率、交付周期和单位成本"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "6984fe0637252466a44a",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "09e688f15b94f47abf33": {
+      "id": "09e688f15b94f47abf33",
+      "summary": "公开摘要显示，《Monotonic Machine Learning For Semiconductor Mask Synthesis》主要讨论：Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+      "coreJudgment": "这条信息为算力/芯片、半导体制造提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注产能、良率、先进封装、存储瓶颈与供应商议价权。",
+      "evidence": [
+        "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering ."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "订单与产能利用率",
+        "良率、交付周期和单位成本"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "0e7c68b918021adc2a88",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "22881a511c9102de4a8a": {
+      "id": "22881a511c9102de4a8a",
+      "summary": "公开摘要显示，《New US chip export controls; WAICO meets; Central Rural Work Conference; MERS; China in the center of the world stage》主要讨论：In this issue: 1. China standing at the center of the world stage 2. US Congress legislates tighter chip export controls 3. World Artificial Intelligence Cooperation Organization meets 4. Central Rural Work Conference 5. Diseased pig scandal 6. MERS in Xinjiang 7. Dune: Part Three cancelled in China?",
+      "coreJudgment": "这条信息为INTC提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "In this issue: 1. China standing at the center of the world stage 2. US Congress legislates tighter chip export controls 3. World Artificial Intelligence Cooperation Organization meets 4. Central Rural Work Conference…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "b59f4f88f9c5c7920b61",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "052229f0ba5fdae0d0d5": {
+      "id": "052229f0ba5fdae0d0d5",
+      "summary": "公开摘要显示，《LG Electronics reportedly designing Instagram video chip for Meta in custom silicon push》主要讨论：LG Electronics is developing a dedicated video-processing chip for Meta Platforms' Instagram, according to a Korean newspaper report. The project would extend the appliance and TV maker's in-house chip design capabilities to an outside Big Tech customer.",
+      "coreJudgment": "这条信息为META提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "LG Electronics is developing a dedicated video-processing chip for Meta Platforms' Instagram, according to a Korean newspaper report. The project would extend the appliance and TV maker's in-house chip design…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "bd22b532b463557874d2",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "43c899177fa5155ae686": {
+      "id": "43c899177fa5155ae686",
+      "summary": "公开摘要显示，《AI Interconnect: Scale-Up Vs. Scale-Out Explained》主要讨论：Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
+      "coreJudgment": "这条信息为AI模型、算力/芯片提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注产能、良率、先进封装、存储瓶颈与供应商议价权。",
+      "evidence": [
+        "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "订单与产能利用率",
+        "良率、交付周期和单位成本"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "78f0f5523f90ea9c0751",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "14893a0495d26ec8c050": {
+      "id": "14893a0495d26ec8c050",
+      "summary": "公开摘要显示，《Can AI Capture Chip Design Expertise?》主要讨论：AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .",
+      "coreJudgment": "这条信息为AI模型、算力/芯片提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注产能、良率、先进封装、存储瓶颈与供应商议价权。",
+      "evidence": [
+        "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering ."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "订单与产能利用率",
+        "良率、交付周期和单位成本"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "5722b76ed2e6f38d868f",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "9475aee2691b33870311": {
+      "id": "9475aee2691b33870311",
+      "summary": "公开摘要显示，《Monotonic Machine Learning Improves Full-Chip Inverse Lithography》主要讨论：Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+      "coreJudgment": "这条信息为算力/芯片、半导体制造提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注产能、良率、先进封装、存储瓶颈与供应商议价权。",
+      "evidence": [
+        "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering ."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "订单与产能利用率",
+        "良率、交付周期和单位成本"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "33ab04970ba7a78ca3e5",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "fbaf324950c9eae45569": {
+      "id": "fbaf324950c9eae45569",
+      "summary": "公开摘要显示，《MISO Power Market Outlook 2026: What Replaces Coal?》主要讨论：REPORT Published on December 21, 2026 Executive summary After years of little demand growth, the Midcontinent Independent System Operator (MISO) region is entering a data center-led expansion, and MISO North power prices triple between 2025 and 2050 in BloombergNEF’s base case. Data center demand determines how much MISO must build: about 200GW of new…",
+      "coreJudgment": "这条信息为云/数据中心、财报/估值提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "REPORT Published on December 21, 2026 Executive summary After years of little demand growth, the Midcontinent Independent System Operator (MISO) region is entering a data center-led expansion, and MISO North power…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "07fad82e8596c041b5e9",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "e11565f146199de766b0": {
+      "id": "e11565f146199de766b0",
+      "summary": "公开摘要显示，《2026 review: Chinese open AI models win in usage but US labs still win in spending》主要讨论：Chinese open-weight models led by DeepSeek became a mainstream alternative to US frontier systems in 2026, taking a growing share of AI workloads at a fraction of the price. They have not yet taken most of the money, and cheaper models have not reduced demand for computing power.",
+      "coreJudgment": "这条信息为AI模型、中国科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Chinese open-weight models led by DeepSeek became a mainstream alternative to US frontier systems in 2026, taking a growing share of AI workloads at a fraction of the price. They have not yet taken most of the money…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "456ed9d8be6823402eca",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "c59aa864597823d03f02": {
+      "id": "c59aa864597823d03f02",
+      "summary": "公开摘要显示，《2026 review: Jensen Huang's crisis exposes AI industry's single-point-of-failure risk heading into 2027》主要讨论：Jensen Huang's 11-day exit from and return to Nvidia's top job in November was one of 2026's defining events for the AI industry. It turned the governance and export compliance of the company, seen as \"the central bank of AI\", into a matter for Congress, and showed how much of the industry's chip supply and financing rests on a single executive with no…",
+      "coreJudgment": "这条信息为NVDA提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Jensen Huang's 11-day exit from and return to Nvidia's top job in November was one of 2026's defining events for the AI industry. It turned the governance and export compliance of the company, seen as \"the central bank…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "a46264f707c7c65b54d0",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "8b2f0952f6baf897a3e9": {
+      "id": "8b2f0952f6baf897a3e9",
+      "summary": "公开摘要显示，《Why Protecting Ratepayers Is Harder Than It Sounds》主要讨论：AI and data centers are driving a surge in electricity demand — and putting new pressure on utilities and regulators to figure out who should pay for the infrastructure needed to support it. As utilities make major investments to serve these new loads, two questions are becoming increasingly urgent: how do you make sure new large load customers pay their…",
+      "coreJudgment": "这条信息为AI模型、云/数据中心、能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "AI and data centers are driving a surge in electricity demand — and putting new pressure on utilities and regulators to figure out who should pay for the infrastructure needed to support it. As utilities make major…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "d3d7cf95a57c9ab7a696",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "ea8b7b072b643437e20d": {
+      "id": "ea8b7b072b643437e20d",
+      "summary": "公开摘要显示，《STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more》主要讨论：Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs",
+      "coreJudgment": "这条信息为中国科技、创投/融资、生物科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "c1c374854500c824bf2a",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "97935b6f9bd59366d980": {
+      "id": "97935b6f9bd59366d980",
+      "summary": "公开摘要显示，《Anthropic to block LLM pretraining research on next Claude Opus, drawing charges of anti-competitive behavior》主要讨论：Anthropic will stop its next flagship model from helping anyone research how large language models are built, a decision that has turned a safety policy into a fight over who gets to advance frontier AI. The company says the move will slow the spread of algorithmic breakthroughs, including to China. Critics argue that it fences off a capability Anthropic…",
+      "coreJudgment": "这条信息为AI模型、中国科技、政策/地缘提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Anthropic will stop its next flagship model from helping anyone research how large language models are built, a decision that has turned a safety policy into a fight over who gets to advance frontier AI. The company…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "21d8f2f0fddb4912fff8",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "ef39748c4bab05fadf9a": {
+      "id": "ef39748c4bab05fadf9a",
+      "summary": "公开摘要显示，《Asus chair sees US-China AI gap narrowing over the long term》主要讨论：China's AI capabilities should not be underestimated amid the debate over how far it trails the US, Asus chairman Jonney Shih told reporters on December 20, adding that he expects US and Chinese AI technologies to become very close over the long term.",
+      "coreJudgment": "这条信息为AI模型、中国科技、企业软件提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "China's AI capabilities should not be underestimated amid the debate over how far it trails the US, Asus chairman Jonney Shih told reporters on December 20, adding that he expects US and Chinese AI technologies to…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "21ad68ad0ce38029a446",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "0101377598a3cf13c07f": {
+      "id": "0101377598a3cf13c07f",
+      "summary": "公开摘要显示，《Asus chairman defends Jensen Huang, denies Nvidia halted supplies》主要讨论：Asus chairman Jonney Shih has denied market reports that Nvidia suspended shipments to Asus, saying the company's server operations remain normal, while publicly defending Nvidia CEO Jensen Huang as a key leader of the global AI industry.",
+      "coreJudgment": "这条信息为NVDA提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Asus chairman Jonney Shih has denied market reports that Nvidia suspended shipments to Asus, saying the company's server operations remain normal, while publicly defending Nvidia CEO Jensen Huang as a key leader of the…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "283b36a45c865c6cc05f",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "970daa5f0df95f938a0f": {
+      "id": "970daa5f0df95f938a0f",
+      "summary": "公开摘要显示，《Asus inventory hits record high as it bets on AI servers, physical AI》主要讨论：Asus' inventory has reached a record high as the company stocks up on scarce and increasingly expensive components for its fast-growing AI server business, chairman Jonney Shih told reporters on December 20, as the Taiwanese company bets on AI servers, agentic AI PCs, and a newly formed physical AI business group for 2027.",
+      "coreJudgment": "这条信息为AI模型、云/数据中心、亚洲供应链提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Asus' inventory has reached a record high as the company stocks up on scarce and increasingly expensive components for its fast-growing AI server business, chairman Jonney Shih told reporters on December 20, as the…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "905e761e982b32a15fe5",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "22ebeb46f6e77cfc4ac7": {
+      "id": "22ebeb46f6e77cfc4ac7",
+      "summary": "公开摘要显示，《China pledges financing and help building national AI models as WAICO begins operations》主要讨论：China has pledged to help members of a new international artificial intelligence organization finance AI projects and train their own large models as Beijing seeks a larger role in shaping how developing countries use the technology.",
+      "coreJudgment": "这条信息为INTC提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "China has pledged to help members of a new international artificial intelligence organization finance AI projects and train their own large models as Beijing seeks a larger role in shaping how developing countries use…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "bdabd9a4c6c1f5e4f5c7",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "3473fe9b227f8a17633c": {
+      "id": "3473fe9b227f8a17633c",
+      "summary": "公开摘要显示，《India says two chip materials makers have committed to local manufacturing》主要讨论：Two major semiconductor materials manufacturers have committed to producing in India following talks held during his recent visit to Japan, India's Union Minister for Electronics and Information Technology Ashwini Vaishnaw said on December 18, as the government seeks to strengthen the country's domestic chip supply chain.",
+      "coreJudgment": "这条信息为算力/芯片、亚洲供应链、政策/地缘提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Two major semiconductor materials manufacturers have committed to producing in India following talks held during his recent visit to Japan, India's Union Minister for Electronics and Information Technology Ashwini…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "bdb511bd4da424179f4f",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "3016d48ec8e50e2732bd": {
+      "id": "3016d48ec8e50e2732bd",
+      "summary": "公开摘要显示，《Interview: AUO's Darwin Precisions eyes CPO and advanced packaging, expects first products in 2027》主要讨论：Darwin Precisions, a display component maker in the AUO Group, sees its ultra-precision processing technology as a way into the semiconductor market. The company is targeting advanced packaging and co-packaged optics (CPO) and expects to launch products in 2027, chairman Michael Tsai told DIGITIMES in an exclusive interview.",
+      "coreJudgment": "这条信息为算力/芯片、先进封装、长寿提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Darwin Precisions, a display component maker in the AUO Group, sees its ultra-precision processing technology as a way into the semiconductor market. The company is targeting advanced packaging and co-packaged optics…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "fa699cbbf07c258da4b7",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "a726b5cdbfbec2bc9eb2": {
+      "id": "a726b5cdbfbec2bc9eb2",
+      "summary": "公开摘要显示，《LG reportedly turns to AI and humanoid robots as Chinese rivals pressure appliance business》主要讨论：LG is turning to AI and humanoid robotics as Chinese competitors challenge its long-standing strength in home appliances, with the South Korean group preparing a new bipedal CLOiD robot and building technologies aimed at a future household robotics market.",
+      "coreJudgment": "这条信息为AI模型、中国科技、亚洲供应链提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "LG is turning to AI and humanoid robotics as Chinese competitors challenge its long-standing strength in home appliances, with the South Korean group preparing a new bipedal CLOiD robot and building technologies aimed…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "0cf0345d9c8ad3647bae",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "168650cb8ba3f99dc381": {
+      "id": "168650cb8ba3f99dc381",
+      "summary": "公开摘要显示，《Samsung SDI targets humanoid robots with higher-power batteries》主要讨论：Samsung SDI reportedly plans to supply higher-power cylindrical batteries for Samsung Electronics' humanoid robots in the second half of 2027, as the South Korean battery maker expands beyond electric vehicles (EVs) and prepares to commercialize its all-solid-state batteries.",
+      "coreJudgment": "这条信息为半导体制造、能源/电网、亚洲供应链提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Samsung SDI reportedly plans to supply higher-power cylindrical batteries for Samsung Electronics' humanoid robots in the second half of 2027, as the South Korean battery maker expands beyond electric vehicles (EVs) and…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "46b852eac493fb2053d9",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "5aad44fd0a112ef7dfc9": {
+      "id": "5aad44fd0a112ef7dfc9",
+      "summary": "公开摘要显示，《Sigurd sets 2027 capex at nearly NT$7 billion》主要讨论：Taiwanese IC testing and packaging company Sigurd Microelectronics has approved a capital expenditure (capex) budget of NT$6.92 billion (approx. US$209.25 million) for 2027, down more than 20% from the roughly NT$8.8 billion actually spent in 2026, after additional funds were allocated that year. The budget will mainly support equipment replacement and…",
+      "coreJudgment": "这条信息为亚洲供应链、长寿、财报/估值提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Taiwanese IC testing and packaging company Sigurd Microelectronics has approved a capital expenditure (capex) budget of NT$6.92 billion (approx. US$209.25 million) for 2027, down more than 20% from the roughly NT$8.8…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "88683ab7eb3b4ef91aa9",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "95d9d3c5d81e85ff1880": {
+      "id": "95d9d3c5d81e85ff1880",
+      "summary": "公开摘要显示，《South Korea urged to tighten EV battery data standards》主要讨论：As competition in the electric vehicle (EV) market intensifies, battery safety throughout a vehicle's operating life is drawing greater attention. South Korea should improve the reliability of battery data throughout the battery life cycle and establish third-party verification mechanisms, according to a researcher at LG Business Research. Such safety…",
+      "coreJudgment": "这条信息为能源/电网、亚洲供应链、企业软件提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "As competition in the electric vehicle (EV) market intensifies, battery safety throughout a vehicle's operating life is drawing greater attention. South Korea should improve the reliability of battery data throughout…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "6e82ce3ef82b1a3e2c45",
+      "generatedAt": "2026-12-28T05:57:14Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "7f2b2b28d6731a7a2e7a": {
+      "id": "7f2b2b28d6731a7a2e7a",
+      "summary": "公开摘要显示，《SpaceX's three potential AI chip paths: Taiwan's ASIC firms eye independent development》主要讨论：How SpaceX will pursue its in-house chip development strategy has sparked discussions among application-specific integrated circuit (ASIC) design service providers, particularly after Elon Musk's brief but ambiguous denial of recent media reports.",
+      "coreJudgment": "这条信息为AI模型、算力/芯片、亚洲供应链提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "How SpaceX will pursue its in-house chip development strategy has sparked discussions among application-specific integrated circuit (ASIC) design service providers, particularly after Elon Musk's brief but ambiguous…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "a675fe2a7b544f6b0dd4",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "ad29cb676fe1d93f2f86": {
+      "id": "ad29cb676fe1d93f2f86",
+      "summary": "公开摘要显示，《Tata backs photomask localization, but India may need overseas foundry demand》主要讨论：Tata Electronics is engaging with global photomask suppliers to address its near-term requirements and longer-term localization plans, as analysts caution that India's domestic semiconductor manufacturing activity may initially fall short of the scale needed to sustain commercially viable photomask production.",
+      "coreJudgment": "这条信息为算力/芯片、半导体制造、长寿提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Tata Electronics is engaging with global photomask suppliers to address its near-term requirements and longer-term localization plans, as analysts caution that India's domestic semiconductor manufacturing activity may…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "590ab336a92c4fed34d3",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "f0a35bf3cde17d1611ab": {
+      "id": "f0a35bf3cde17d1611ab",
+      "summary": "目前只能确认标题《Yanfei Sun on the State of Religion in China》及来源信息，尚无足够公开正文支持更具体的结论。",
+      "coreJudgment": "这条信息为中国科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "公开标题：Yanfei Sun on the State of Religion in China"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "1b02725373e1271196a1",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "b0029c48ec63503467b8": {
+      "id": "b0029c48ec63503467b8",
+      "summary": "公开摘要显示，《Transcript: What 2026 Meant for Wind, Solar, Batteries — and Data Centers》主要讨论：This transcript has been automatically generated. Subscribe to “Shift Key” and find this episode on Apple Podcasts , Spotify , Amazon , YouTube , or wherever you get your podcasts. You can also add the show’s RSS feed to your podcast app to follow us directly. Robinson Meyer: Hello, we are in the final working days of 2026. And so I wanted to take an…",
+      "coreJudgment": "这条信息为INTC、AMZN、AAPL提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "This transcript has been automatically generated. Subscribe to “Shift Key” and find this episode on Apple Podcasts , Spotify , Amazon , YouTube , or wherever you get your podcasts. You can also add the show’s RSS feed…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "f30490f3251a474042de",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "af0be5dd5b3aea35c4f8": {
+      "id": "af0be5dd5b3aea35c4f8",
+      "summary": "公开摘要显示，《What 2026 Meant for Wind, Solar, Batteries — and Data Centers》主要讨论：When the year began, just a few dozen local governments had prohibited data centers in the United States. But over the past 12 months, more than 800 have enacted new bans or restrictions. As 2026 ends, we’re taking a look back at two trends that defined the year. The first trend is the ongoing simmering local opposition to clean energy. The second one —…",
+      "coreJudgment": "这条信息为云/数据中心、能源/电网、政策/地缘提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "When the year began, just a few dozen local governments had prohibited data centers in the United States. But over the past 12 months, more than 800 have enacted new bans or restrictions. As 2026 ends, we’re taking a…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "2af01c3f329d405a9dd1",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "38f248660b0846e49406": {
+      "id": "38f248660b0846e49406",
+      "summary": "公开摘要显示，《2026 In Review: Faster Design, Harder To Trust》主要讨论：Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+      "coreJudgment": "这条信息为算力/芯片提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注产能、良率、先进封装、存储瓶颈与供应商议价权。",
+      "evidence": [
+        "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "订单与产能利用率",
+        "良率、交付周期和单位成本"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "b75e2514af075de5df5f",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "322efcc757b2f247438c": {
+      "id": "322efcc757b2f247438c",
+      "summary": "公开摘要显示，《Designing Quieter Ships With Acoustic Simulation Software》主要讨论：No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential. The post Designing Quieter Ships With Acoustic Simulation Software appeared first on Semiconductor Engineering .",
+      "coreJudgment": "这条信息为算力/芯片提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注产能、良率、先进封装、存储瓶颈与供应商议价权。",
+      "evidence": [
+        "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential. The post Designing Quieter Ships With Acoustic Simulation…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "订单与产能利用率",
+        "良率、交付周期和单位成本"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "a1a3f7b28627acdb42ed",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "8c6ef7171b263f98d0a7": {
+      "id": "8c6ef7171b263f98d0a7",
+      "summary": "公开摘要显示，《Interview: Foxconn discusses battery capacity with global partners as internal units eye gel batteries》主要讨论：Foxconn has established the Hefa battery center in Kaohsiung as the group's core base for battery research, development, and production for EVs, energy storage, and other applications. The center entered mass production in the second half of 2025. Troy Wu, Foxconn's assistant vice president and head of battery strategy, said the center is intended to become…",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Foxconn has established the Hefa battery center in Kaohsiung as the group's core base for battery research, development, and production for EVs, energy storage, and other applications. The center entered mass production…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "553e54dcef509452ea67",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "2df863a01e9a79bfb73a": {
+      "id": "2df863a01e9a79bfb73a",
+      "summary": "公开摘要显示，《Weekly Dose of Optimism #225》主要讨论：Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses",
+      "coreJudgment": "这条信息为HBM/存储、生物科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "用于建立公司和产业长期框架，关键判断仍需回到一手数据。",
+      "evidence": [
+        "Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司披露与一手数据能否验证核心判断",
+        "竞争者和替代方案的变化"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "b58b66e0b5cad504c7bb",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "7ee9c26fabc752ee96ad": {
+      "id": "7ee9c26fabc752ee96ad",
+      "summary": "公开摘要显示，《Trump DOE reinstates $189M award for clean cement startup》主要讨论：The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone — about 1.5 years after the Department of Energy began gutting billions of dollars in federal awards for industrial decarbonization projects. On Monday, Brimstone said it had won back the award from the DOE, which…",
+      "coreJudgment": "这条信息为能源/电网、创投/融资、生物科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone — about 1.5 years after the Department of Energy began gutting billions of dollars in federal awards for industrial…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "20136d4d64ea5f6648e7",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "a53ea970b7246a5270b3": {
+      "id": "a53ea970b7246a5270b3",
+      "summary": "公开摘要显示，《The History of Ethanol Is More Exciting Than You Think》主要讨论：The most recent farm bill — which Congress passed last week — will let companies sell gasoline with higher amounts of ethanol mixed in, all year round. Ethanol, if you remember your high school chemistry, is just alcohol — the exact same alcohol, chemically, that’s in beer or wine or spirits. Since the mid-aughts, it’s been a mandatory addition to U.S…",
+      "coreJudgment": "这条信息为政策/地缘提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "The most recent farm bill — which Congress passed last week — will let companies sell gasoline with higher amounts of ethanol mixed in, all year round. Ethanol, if you remember your high school chemistry, is just…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "b489c398e10f0de05f4a",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "f16e7e176f72e8eeb851": {
+      "id": "f16e7e176f72e8eeb851",
+      "summary": "公开摘要显示，《STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules》主要讨论：Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
+      "coreJudgment": "这条信息为半导体制造、亚洲供应链、生物科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "14e904c8b0e2d3fc4c2f",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "7b67a6c93c94804b05f7": {
+      "id": "7b67a6c93c94804b05f7",
+      "summary": "公开摘要显示，《Accton says it is not on US Entity List after name listed as logistics firm's alias》主要讨论：Taiwanese networking company Accton Technology said it is not subject to US export controls after the US Commerce Department's Bureau of Industry and Security (BIS) added Taiwan's Fortune Global Logistics Co. to its Entity List and named \"Accton Technology Corporation\" – identical to Accton's English corporate name – as one of the logistics firm's aliases.",
+      "coreJudgment": "这条信息为亚洲供应链、政策/地缘提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Taiwanese networking company Accton Technology said it is not subject to US export controls after the US Commerce Department's Bureau of Industry and Security (BIS) added Taiwan's Fortune Global Logistics Co. to its…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "dc398e90ef90117edf81",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "5fe04c6b761dcddd3ddc": {
+      "id": "5fe04c6b761dcddd3ddc",
+      "summary": "公开摘要显示，《LG Innotek commits KRW2.27 trillion to FC-BGA capacity in South Korea and Vietnam》主要讨论：LG Innotek is investing KRW2.27 trillion (approx. US$1.69 billion) in high-performance FC-BGA production for servers and networks, splitting the funds between a domestic capacity expansion and its Vietnamese subsidiary, according to two regulatory filings made on December 15, 2026. The Vietnam portion turns a unit whose main business is camera modules into…",
+      "coreJudgment": "这条信息为云/数据中心、亚洲供应链提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "LG Innotek is investing KRW2.27 trillion (approx. US$1.69 billion) in high-performance FC-BGA production for servers and networks, splitting the funds between a domestic capacity expansion and its Vietnamese subsidiary…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "bacd0ca4ada306f2fb8a",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "b3b7f1ab883a03be65cf": {
+      "id": "b3b7f1ab883a03be65cf",
+      "summary": "公开摘要显示，《Qualcomm expects global job cuts to affect 5% of ex-Alphawave staff in data center unit》主要讨论：Qualcomm expects to cut about 5% of the employees who joined through its acquisition of Alphawave and now work in its data center business, a year after buying the UK chip designer to accelerate its expansion into that market.",
+      "coreJudgment": "这条信息为算力/芯片、云/数据中心提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Qualcomm expects to cut about 5% of the employees who joined through its acquisition of Alphawave and now work in its data center business, a year after buying the UK chip designer to accelerate its expansion into that…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "3da021ea5efec4b40412",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "f7ab4f5686738f4990f1": {
+      "id": "f7ab4f5686738f4990f1",
+      "summary": "公开摘要显示，《Taiwan robotics alliance pushes common modules as fragmented supply chain slows commercialization》主要讨论：Taiwan's robotics component suppliers need to combine their parts into modules and subsystems that system makers can use directly if they want to move up the value chain, according to Kevin Wang, CEO of the Taiwan Intelligent Robotics Applications Alliance (TIRAA).",
+      "coreJudgment": "这条信息为INTC提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Taiwan's robotics component suppliers need to combine their parts into modules and subsystems that system makers can use directly if they want to move up the value chain, according to Kevin Wang, CEO of the Taiwan…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "f6d4db4ab3aa4e7f2482",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "84537714dae1dff48ae1": {
+      "id": "84537714dae1dff48ae1",
+      "summary": "公开摘要显示，《Taiwan's zero tariff on US cars unlikely before Lunar New Year as Section 301 process drags on》主要讨论：Taiwan's pledge to scrap its 17.5% import tariff on US-made passenger cars is unlikely to be finalized before the Lunar New Year holiday in early February 2027, Taiwanese auto industry sources said, as a change in the legal basis for US tariffs means the bilateral trade deal must wait for a US Section 301 investigation to run its course.",
+      "coreJudgment": "这条信息为亚洲供应链、政策/地缘提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Taiwan's pledge to scrap its 17.5% import tariff on US-made passenger cars is unlikely to be finalized before the Lunar New Year holiday in early February 2027, Taiwanese auto industry sources said, as a change in the…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "d7c7551df3305a4f7e7b",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "4dbcae5344533b7d8e81": {
+      "id": "4dbcae5344533b7d8e81",
+      "summary": "公开摘要显示，《ART, Morrison join AGL in 2GW Australian green energy venture》主要讨论：Australian Retirement Trust (ART) and Morrison, an infrastructure investment manager, have partnered with AGL Energy to establish a new investment platform focused on delivering over 2GW of renewable energy capacity in Australia.",
+      "coreJudgment": "这条信息为能源/电网、创投/融资提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Australian Retirement Trust (ART) and Morrison, an infrastructure investment manager, have partnered with AGL Energy to establish a new investment platform focused on delivering over 2GW of renewable energy capacity in…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "3fe04b6306264e9c8bd0",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "29bd0022b54a03e39cfb": {
+      "id": "29bd0022b54a03e39cfb",
+      "summary": "公开摘要显示，《Opinion: Your AI remembers your health history. Can you take it with you?》主要讨论：Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.",
+      "coreJudgment": "这条信息为AI模型提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "815f40fdff0d24c859ce",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "0c93f10add438d4a9eb3": {
+      "id": "0c93f10add438d4a9eb3",
+      "summary": "公开摘要显示，《Petrobras and EDF to develop 167.4MW wind farm in Brazil》主要讨论：Petrobras has partnered with EDF power solutions to construct a 167.4MW wind power plant in the state of Bahia, with commissioning targeted for 2029.",
+      "coreJudgment": "这条信息为Energy Monitor提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Petrobras has partnered with EDF power solutions to construct a 167.4MW wind power plant in the state of Bahia, with commissioning targeted for 2029."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "06a192e17a47a61802d5",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "a45fc20b4ae2af55564f": {
+      "id": "a45fc20b4ae2af55564f",
+      "summary": "公开摘要显示，《The 5 Biggest Takeaways From a Year of Project Fights》主要讨论：During the year, it’s easy to lose track of big things that matter. In the energy and climate space, 2026 has been a lot. Conflict over our energy system redefined what politics looks like at a fundamental level, shaping our national midterm elections. There was the rise of the national data center backlash, Trump’s freeze on airspace permission for wind…",
+      "coreJudgment": "这条信息为云/数据中心、能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "During the year, it’s easy to lose track of big things that matter. In the energy and climate space, 2026 has been a lot. Conflict over our energy system redefined what politics looks like at a fundamental level…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "31c847935483c7350a5f",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "b43cfd873f22ccd86c1e": {
+      "id": "b43cfd873f22ccd86c1e",
+      "summary": "公开摘要显示，《Winter Break: December 22nd to January 4th》主要讨论：Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the holidays on a reduced schedule. The full […]",
+      "coreJudgment": "这条信息为中国科技、亚洲供应链提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "用于建立公司和产业长期框架，关键判断仍需回到一手数据。",
+      "evidence": [
+        "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司披露与一手数据能否验证核心判断",
+        "竞争者和替代方案的变化"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "97ab471ec38bef5652d9",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "3d4d4b205e48505318a3": {
+      "id": "3d4d4b205e48505318a3",
+      "summary": "公开摘要显示，《SEG Solar to open 4GW AI-driven module factory in Texas by 2027》主要讨论：SEG Solar has announced plans to build a fully automated, AI-powered solar module factory at its Tomball Industrial Campus in Texas, US.",
+      "coreJudgment": "这条信息为能源/电网、生物科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "SEG Solar has announced plans to build a fully automated, AI-powered solar module factory at its Tomball Industrial Campus in Texas, US."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "73a776dc8ba36556c1c6",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "cb9d596be90b17f16d23": {
+      "id": "cb9d596be90b17f16d23",
+      "summary": "公开摘要显示，《It’s hard to decarbonize factories. These states have blueprints.》主要讨论：The Trump administration has scrapped many of the most promising federal programs to decarbonize factories and other energy-hungry facilities over the past two years — but states are pushing ahead anyway. About a quarter of the nation’s planet-warming pollution comes from the industrial sector, largely as a result…",
+      "coreJudgment": "这条信息为能源/电网、生物科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "The Trump administration has scrapped many of the most promising federal programs to decarbonize factories and other energy-hungry facilities over the past two years — but states are pushing ahead anyway. About a…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "67e0111b78bc978b84d4",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "a23caab7f14e958edfed": {
+      "id": "a23caab7f14e958edfed",
+      "summary": "公开摘要显示，《2026: the year that rewrote the energy security rulebook》主要讨论：The Hormuz crisis has changed how governments, companies and households buy and use energy. Many of those changes will stay after the strait reopens, writes Sverre Alvik.",
+      "coreJudgment": "这条信息为能源/电网、政策/地缘提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "The Hormuz crisis has changed how governments, companies and households buy and use energy. Many of those changes will stay after the strait reopens, writes Sverre Alvik."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "3b954fb5da6235e92966",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "21aed3846ae688f52191": {
+      "id": "21aed3846ae688f52191",
+      "summary": "公开摘要显示，《Federal Court Orders Energy Department to Reinstate Terminated Grants》主要讨论：Current conditions: Today marks the shortest day of the year in the Northern Hemisphere, where the winter solstice arrives at 3:50 p.m. ET • A major winter storm is dumping up to 2 feet of snow on Newfoundland • Temperatures are topping 108 degrees Fahrenheit in Tete, the northwestern Mozambique region known for coal and hydroelectric production. THE TOP…",
+      "coreJudgment": "这条信息为能源/电网、企业软件提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Current conditions: Today marks the shortest day of the year in the Northern Hemisphere, where the winter solstice arrives at 3:50 p.m. ET • A major winter storm is dumping up to 2 feet of snow on Newfoundland •…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "83d91b2213c4593a70d0",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "d6bf16a4c4f6a5b94aac": {
+      "id": "d6bf16a4c4f6a5b94aac",
+      "summary": "公开摘要显示，《Transcript: The History of Ethanol Is More Exciting Than You Think》主要讨论：This transcript has been automatically generated. Subscribe to “Shift Key” and find this episode on Apple Podcasts , Spotify , Amazon , YouTube , or wherever you get your podcasts. You can also add the show’s RSS feed to your podcast app to follow us directly. Robinson Meyer: Hello, it’s Tuesday, December 22, and Congress last week passed the big farm bill…",
+      "coreJudgment": "这条信息为AMZN、AAPL提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "This transcript has been automatically generated. Subscribe to “Shift Key” and find this episode on Apple Podcasts , Spotify , Amazon , YouTube , or wherever you get your podcasts. You can also add the show’s RSS feed…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "8b63828934423282ffc9",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "352f099ac84cc4fef9c4": {
+      "id": "352f099ac84cc4fef9c4",
+      "summary": "公开摘要显示，《Canary Media’s most-read stories of 2026》主要讨论：Canary Media published hundreds of stories this year, but readers like you loved 10 of them more than the rest. From balcony solar updates to charts, charts, and more charts, here are our most-read stories of 2026. 10. Balcony solar is taking state legislatures by storm If 2026 was the year of anything in clean…",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Canary Media published hundreds of stories this year, but readers like you loved 10 of them more than the rest. From balcony solar updates to charts, charts, and more charts, here are our most-read stories of 2026. 10…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "d31fafe922d6548e27fc",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "0e13d56100537ec832be": {
+      "id": "0e13d56100537ec832be",
+      "summary": "公开摘要显示，《Google brings back Duplex, once an AI ethics flashpoint, as a calling feature in Gemini》主要讨论：Google Duplex, the AI phone-calling technology that sparked an ethics row in 2018 for sounding too human, is back at the front of Google's AI strategy. Google built Duplex into Gemini's Tasks feature in November 2026 and, on December 14, launched a new Gemini agent that can call businesses, turning the once-unsettling idea of an AI making calls on a…",
+      "coreJudgment": "这条信息为GOOGL提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "Google Duplex, the AI phone-calling technology that sparked an ethics row in 2018 for sounding too human, is back at the front of Google's AI strategy. Google built Duplex into Gemini's Tasks feature in November 2026…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "670df87312c41c496398",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "ad0a654db356db90781e": {
+      "id": "ad0a654db356db90781e",
+      "summary": "公开摘要显示，《Sign In: The top 100 biotech VCs - Endpoints News》主要讨论：Sign In: The top 100 biotech VCs Endpoints News",
+      "coreJudgment": "这条信息为生物科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Sign In: The top 100 biotech VCs Endpoints News"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "7a4df2eba4f5649e6d03",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "0a1ee4dfc5e4a22aa4df": {
+      "id": "0a1ee4dfc5e4a22aa4df",
+      "summary": "公开摘要显示，《STAT+: AbbVie licenses obesity drug from Chinese company》主要讨论：AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
+      "coreJudgment": "这条信息为中国科技、生物科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "dd0ede03f80b3a835ea7",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "f332eb9ead7c6cef1f22": {
+      "id": "f332eb9ead7c6cef1f22",
+      "summary": "公开摘要显示，《Five North Carolina towns get federal grant for clean energy microgrids》主要讨论：When it comes to household electricity, the people of Farmville, North Carolina, are especially plagued by the two major problems confronting so many across the country: cost and reliability. The town of about 4,600 runs its own grid. But it buys all of its power wholesale from utilities that are steadily raising…",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "When it comes to household electricity, the people of Farmville, North Carolina, are especially plagued by the two major problems confronting so many across the country: cost and reliability. The town of about 4,600…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "009b9b0bf68c7a14484f",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "28b3a2d20e8eea8a2bdc": {
+      "id": "28b3a2d20e8eea8a2bdc",
+      "summary": "公开摘要显示，《My year-end gratitude list for California’s clean energy wins》主要讨论：This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome to the last California Wire for 2026! I’m sure you’re looking forward to spending time with family and friends — and away from the manic-depressive news…",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome to the last California Wire for 2026! I’m sure you’re looking…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "9e5e3090910bcc89abc7",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "76ca7cb82fffe097efb9": {
+      "id": "76ca7cb82fffe097efb9",
+      "summary": "公开摘要显示，《What to read, watch, and play this holiday season if you’re into clean energy》主要讨论：2026 is finally coming to a close. For lots of us, that means a holiday break — and a bit more free time than usual. If you’re anything like the Canary Media team (aka a clean energy nerd), you might be in search of something decarbonization-related to sink your teeth into. Well, look no further: Our editors and…",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "2026 is finally coming to a close. For lots of us, that means a holiday break — and a bit more free time than usual. If you’re anything like the Canary Media team (aka a clean energy nerd), you might be in search of…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "ada871a728ed55b0a63a",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "95f44909b15dcdd091d7": {
+      "id": "95f44909b15dcdd091d7",
+      "summary": "公开摘要显示，《Top Construction Physics Posts of 2026, and Suggest a Post Idea》主要讨论：Construction Physics is taking a brief holiday break from the normal reading list this week.",
+      "coreJudgment": "这条信息为Construction Physics提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "用于建立公司和产业长期框架，关键判断仍需回到一手数据。",
+      "evidence": [
+        "Construction Physics is taking a brief holiday break from the normal reading list this week."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司披露与一手数据能否验证核心判断",
+        "竞争者和替代方案的变化"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "cf57e9283afbd0c30b65",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "b9a420a8409348c0d6b6": {
+      "id": "b9a420a8409348c0d6b6",
+      "summary": "公开摘要显示，《Scout’s 144MW Gonzaga Ridge wind farm begins commercial operations》主要讨论：Scout Clean Energy said that commercial operations have commenced at the Gonzaga Ridge Wind Farm in Merced County, California.",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Scout Clean Energy said that commercial operations have commenced at the Gonzaga Ridge Wind Farm in Merced County, California."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "9884c79c31570e79b1e0",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "ec21f77b6e7bb90266bb": {
+      "id": "ec21f77b6e7bb90266bb",
+      "summary": "公开摘要显示，《The U.S. Is Preparing to Attack Cuba》主要讨论：Current conditions: Bethlehem, the West Bank city where Christians believe Jesus of Nazareth was born in a manger more than two millennia ago, will be warm and sunny for Christmas celebrations • New York City, by contrast, is bracing for flooding and winds of up to 50 miles per hour from a Christmas Eve storm • Good news for Santa: The forecast shows clear…",
+      "coreJudgment": "这条信息为财报/估值提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Current conditions: Bethlehem, the West Bank city where Christians believe Jesus of Nazareth was born in a manger more than two millennia ago, will be warm and sunny for Christmas celebrations • New York City, by…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "289b46a3c8acbdce7fed",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "81fe22b9e022e7e33e9d": {
+      "id": "81fe22b9e022e7e33e9d",
+      "summary": "公开摘要显示，《The Claude Conjectures and the Real World of Biology》主要讨论：Let’s talk about Anthropic’s “Claude Conjectures”; everyone else seems to be. There are over 250 of these, and as you’ll see paging through them, the overarching theme of “Genome Gazing” is well warranted. It’s clear that Anthropic has turned their systems loose on as many publicly available genomic databases as they’ve been able to reach. There are some…",
+      "coreJudgment": "这条信息为企业软件、长寿提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Let’s talk about Anthropic’s “Claude Conjectures”; everyone else seems to be. There are over 250 of these, and as you’ll see paging through them, the overarching theme of “Genome Gazing” is well warranted. It’s clear…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "62ff35d0b10015207f22",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "4fd4c9411bde0957db33": {
+      "id": "4fd4c9411bde0957db33",
+      "summary": "公开摘要显示，《Clean power is growing fast in the US. So are local bans on development.》主要讨论：Solar and wind energy have grown rapidly in the U.S. over the last decade. So, too, has opposition to these large-scale projects in the rural areas where most renewable energy is generated — and there’s little sign it’s going away as rising electricity demand fuels further growth. Canary Media analyzed the past…",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Solar and wind energy have grown rapidly in the U.S. over the last decade. So, too, has opposition to these large-scale projects in the rural areas where most renewable energy is generated — and there’s little sign it’s…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "e5e6ec987c6ea2807f87",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "d35ecd7b02ad1db7c7b6": {
+      "id": "d35ecd7b02ad1db7c7b6",
+      "summary": "公开摘要显示，《Sonnedix signs ten-year renewable energy deal with Bondalti》主要讨论：Sonnedix has signed a ten-year power purchase agreement supplying 1.02TWh clean power to Bondalti operations in Spain and Portugal.",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Sonnedix has signed a ten-year power purchase agreement supplying 1.02TWh clean power to Bondalti operations in Spain and Portugal."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "29693163819b5ab845c6",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "4f0eab0ada7970c0f285": {
+      "id": "4f0eab0ada7970c0f285",
+      "summary": "公开摘要显示，《Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023》主要讨论：Comments",
+      "coreJudgment": "这条信息为NVDA提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "61a5238d9ec14f02e4e0",
+      "generatedAt": "2026-12-28T05:57:15Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "c5c6b30c59cfce54fcfa": {
+      "id": "c5c6b30c59cfce54fcfa",
+      "summary": "公开摘要显示，《Exclusive: Over 850 Local Laws Now Restrict Data Centers in U.S.》主要讨论：This is Heatmap Daily, a weekday digest written by our executive editor. Subscribe here. The data center backlash is bigger than ever — at least judged by America’s local legal landscape. Back in July, we noted a surge in local ordinances banning or restricting data centers. More than 500 counties or municipalities had passed local laws, zoning rules, or…",
+      "coreJudgment": "这条信息为AMZN提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "This is Heatmap Daily, a weekday digest written by our executive editor. Subscribe here. The data center backlash is bigger than ever — at least judged by America’s local legal landscape. Back in July, we noted a surge…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "eb8d93857c2e9b1dbe89",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "2e3185d43a4600538dc6": {
+      "id": "2e3185d43a4600538dc6",
+      "summary": "公开摘要显示，《Transcript: Why Protecting Ratepayers Is Harder Than It Sounds》主要讨论：This transcript has been automatically generated. Subscribe to “Load Bearing” and find this episode on Apple Podcasts , Spotify , Amazon , or wherever you get your podcasts. You can also add the show’s RSS feed to your podcast app to follow us directly. Load Bearing is produced by Heatmap News and hosted by Allison Clements, a former commissioner of the…",
+      "coreJudgment": "这条信息为AMZN、AAPL提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "This transcript has been automatically generated. Subscribe to “Load Bearing” and find this episode on Apple Podcasts , Spotify , Amazon , or wherever you get your podcasts. You can also add the show’s RSS feed to your…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "af4d5a4f17f3a78446e6",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "b7547533368be9e622a0": {
+      "id": "b7547533368be9e622a0",
+      "summary": "公开摘要显示，《What to Expect From California’s Next Governor on Climate Policy》主要讨论：Xavier Becerra did not always look like he was headed for the California governor’s mansion. Despite an impressive resume — including a stint as President Biden’s Secretary of Health and Human Services, four years as California attorney general, and 12 terms representing Los Angeles in the U.S. House of Representatives — Becerra was initially polling around…",
+      "coreJudgment": "这条信息为政策/地缘提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Xavier Becerra did not always look like he was headed for the California governor’s mansion. Despite an impressive resume — including a stint as President Biden’s Secretary of Health and Human Services, four years as…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "d71c689202155ba8f554",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "14bafba460bece6ecda2": {
+      "id": "14bafba460bece6ecda2",
+      "summary": "公开摘要显示，《STAT+: AI chatbots can give safe medical advice — until they get pushback》主要讨论：Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+      "coreJudgment": "这条信息为AI模型提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "6f314c285a21e742c60c",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "46dcc62ef0d37b93410c": {
+      "id": "46dcc62ef0d37b93410c",
+      "summary": "公开摘要显示，《STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’》主要讨论：Wyden is teaming up with Sanders to push for a much larger government role in health care.",
+      "coreJudgment": "这条信息为政策/地缘提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Wyden is teaming up with Sanders to push for a much larger government role in health care."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "8ef100e24ac6fbc3e270",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "17771fb4f3d0367e4f17": {
+      "id": "17771fb4f3d0367e4f17",
+      "summary": "公开摘要显示，《The Intelligence Chasm》主要讨论：As frontier models race ahead, our shared understanding of intelligence is vanishing.",
+      "coreJudgment": "这条信息为INTC提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "用于建立公司和产业长期框架，关键判断仍需回到一手数据。",
+      "evidence": [
+        "As frontier models race ahead, our shared understanding of intelligence is vanishing."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司披露与一手数据能否验证核心判断",
+        "竞争者和替代方案的变化"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "fda51dcdb53a4bcb4911",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "96173309e7b5ff94edd2": {
+      "id": "96173309e7b5ff94edd2",
+      "summary": "公开摘要显示，《Could Virginia make data centers pay for their carbon pollution?》主要讨论：Virginia is considering requiring data centers to pay for the carbon emitted by their diesel backup generators and on-site gas and fuel-cell units — a novel approach not yet adopted anywhere in the U.S. The idea is for the payments to be made through the Regional Greenhouse Gas Initiative, a carbon market of 11…",
+      "coreJudgment": "这条信息为云/数据中心提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Virginia is considering requiring data centers to pay for the carbon emitted by their diesel backup generators and on-site gas and fuel-cell units — a novel approach not yet adopted anywhere in the U.S. The idea is for…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "04cd9c3ca39acd6e1e50",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "aad1ccf9d169c30e2991": {
+      "id": "aad1ccf9d169c30e2991",
+      "summary": "公开摘要显示，《New York plug-in solar bill blocked by last-minute veto》主要讨论：At the end of what’s been a banner year for plug-in solar in the U.S., the emissions-free technology has hit its first serious snag. On Saturday, New York’s Democratic Gov. Kathy Hochul vetoed legislation that would have let people reduce their electricity costs with small solar panels that can plug into a standard…",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "At the end of what’s been a banner year for plug-in solar in the U.S., the emissions-free technology has hit its first serious snag. On Saturday, New York’s Democratic Gov. Kathy Hochul vetoed legislation that would…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "962381f42d6bbf297d7c",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "27bc5259e681da309af1": {
+      "id": "27bc5259e681da309af1",
+      "summary": "公开摘要显示，《Trump keeps Minnesota coal plant open amid its clean energy transition》主要讨论：For a decade, the utility Xcel Energy has been working on plans to shut down a Minnesota coal plant and replace it with clean energy and batteries. Now, days before that coal-fired facility was set to shutter, the Trump administration has ordered it to stay online. On Friday, the Department of Energy issued an …",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "For a decade, the utility Xcel Energy has been working on plans to shut down a Minnesota coal plant and replace it with clean energy and batteries. Now, days before that coal-fired facility was set to shutter, the Trump…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "0e2a80443abd87a7058a",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "a39f949923f1b3db34af": {
+      "id": "a39f949923f1b3db34af",
+      "summary": "公开摘要显示，《Prysmian secures notice to proceed for Peninsula–Baleares 2 project》主要讨论：Prysmian has received a notice to proceed from Spain's Red Eléctrica for a submarine power cable connecting Mallorca to the mainland grid.",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Prysmian has received a notice to proceed from Spain's Red Eléctrica for a submarine power cable connecting Mallorca to the mainland grid."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "b4829e0b76f6c30d4203",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "7662995cf8bc4dd673dc": {
+      "id": "7662995cf8bc4dd673dc",
+      "summary": "公开摘要显示，《How Democrats Plan to Investigate Trump on Energy》主要讨论：As Democrats in Congress watched the blue wave break over the country on November 3, their response was swift and amusingly concise. Representative Robert Garcia, who is to become chairman of the House Oversight Committee, issued a two-word statement : “Lawyer up.” At 11:04 p.m. that night, the next leader of the Senate Finance Committee, Ron Wyden, posted…",
+      "coreJudgment": "这条信息为能源/电网提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "As Democrats in Congress watched the blue wave break over the country on November 3, their response was swift and amusingly concise. Representative Robert Garcia, who is to become chairman of the House Oversight…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "7e4b320925c2b3428a10",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "436a9d038bb3160fc512": {
+      "id": "436a9d038bb3160fc512",
+      "summary": "公开摘要显示，《Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.》主要讨论：“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
+      "coreJudgment": "这条信息为亚洲供应链提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "5b3347cec3e36cb993f2",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "d181d5868690403d8505": {
+      "id": "d181d5868690403d8505",
+      "summary": "公开摘要显示，《STAT+: AstraZeneca licenses RNA therapy for respiratory diseases》主要讨论：AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense.",
+      "coreJudgment": "这条信息为生物科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "58250b0e729a8bc05649",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "96cb8211faa7b7c9bdfc": {
+      "id": "96cb8211faa7b7c9bdfc",
+      "summary": "目前只能确认标题《For Beijing Data is Key to National Power: Washington Treats it as a Compliance Problem》及来源信息，尚无足够公开正文支持更具体的结论。",
+      "coreJudgment": "这条信息为中国科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "公开标题：For Beijing Data is Key to National Power: Washington Treats it as a Compliance Problem"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "9cd5fb1036c771396d5a",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "6570f5034aea690715fb": {
+      "id": "6570f5034aea690715fb",
+      "summary": "公开摘要显示，《Is Technological Stagnation Behind Construction’s Poor Productivity?》主要讨论：A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.",
+      "coreJudgment": "这条信息为Construction Physics提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "用于建立公司和产业长期框架，关键判断仍需回到一手数据。",
+      "evidence": [
+        "A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司披露与一手数据能否验证核心判断",
+        "竞争者和替代方案的变化"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "893f90c0f018ac2f147d",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "3db711b88ef60ed6a7a5": {
+      "id": "3db711b88ef60ed6a7a5",
+      "summary": "公开摘要显示，《OpenAI faces tougher credit terms as it leans on Skydive and hardware for its IPO story》主要讨论：In December, OpenAI unveiled an agent that can drive a Mac in real time and confirmed that its first gadget is coming in 2027. Behind both announcements lies a tougher problem: investors are getting nervous.",
+      "coreJudgment": "这条信息为DigiTimes提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "In December, OpenAI unveiled an agent that can drive a Mac in real time and confirmed that its first gadget is coming in 2027. Behind both announcements lies a tougher problem: investors are getting nervous."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "c331b97139a5fa738398",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "65ee9ff63be60f39485d": {
+      "id": "65ee9ff63be60f39485d",
+      "summary": "公开摘要显示，《STAT+: CDC releases plan to eliminate measles again — but says it will take years》主要讨论：Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+      "coreJudgment": "这条信息为创投/融资提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "b95535e213bf4f3c1517",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "85dafd4360f918dc280a": {
+      "id": "85dafd4360f918dc280a",
+      "summary": "公开摘要显示，《Supervised drug consumption site in Rhode Island is sued by Justice Department》主要讨论：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
+      "coreJudgment": "这条信息为生物科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "8de908a9f0bdeb7d7190",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "b714c7e4246a79094154": {
+      "id": "b714c7e4246a79094154",
+      "summary": "目前只能确认标题《Onsens versus Geothermal Energy in Japan》及来源信息，尚无足够公开正文支持更具体的结论。",
+      "coreJudgment": "这条信息为能源/电网、亚洲供应链提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "公开标题：Onsens versus Geothermal Energy in Japan"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "仅标题",
+      "inputHash": "097ceea9abaac5a27a51",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "ffb5d52ed46b5bdb40cc": {
+      "id": "ffb5d52ed46b5bdb40cc",
+      "summary": "公开摘要显示，《Now Is the Time to Prepare for 2027’s Extreme Heat》主要讨论：Australia is the hottest it’s been in as long as 100,000 years . Fifty thousand people died across the continent of Europe this past summer due to extreme temperatures . The waters off California are currently 76 degrees Fahrenheit, when normally they’d be unsurvivable without a wet suit this time of year. And by all accounts, next year, 2027, will be even…",
+      "coreJudgment": "这条信息为Heatmap News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Australia is the hottest it’s been in as long as 100,000 years . Fifty thousand people died across the continent of Europe this past summer due to extreme temperatures . The waters off California are currently 76…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "3f65738da34d6118efc7",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "a7dd1c6a1fe2a0c822e2": {
+      "id": "a7dd1c6a1fe2a0c822e2",
+      "summary": "目前只能确认标题《Congress 431 – Nvidia 0, the Anatomy of a Rout》及来源信息，尚无足够公开正文支持更具体的结论。",
+      "coreJudgment": "这条信息为NVDA提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "公开标题：Congress 431 – Nvidia 0, the Anatomy of a Rout"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "00c907c6045909d45224",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "ff7879dc9a9497d60da2": {
+      "id": "ff7879dc9a9497d60da2",
+      "summary": "公开摘要显示，《Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10》主要讨论：Comments",
+      "coreJudgment": "这条信息为AI模型、中国科技提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "38f70fea5bf470c839c9",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "d5f683323fe449d2560e": {
+      "id": "d5f683323fe449d2560e",
+      "summary": "公开摘要显示，《A Mining Spill in Chile Shows the Costs of Surging Copper Demand》主要讨论：Current conditions: Seattle received more than 80% of its annual expected snow in one day on Sunday, delaying travel plans for the rest of the week • All five of the hottest places on Earth today are in Australia, with the remote coastal headland of Red Rocks Point clocking in at nearly 118 degrees Fahrenheit • It’s a crisp 46-degree day here in New York…",
+      "coreJudgment": "这条信息为Heatmap News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Current conditions: Seattle received more than 80% of its annual expected snow in one day on Sunday, delaying travel plans for the rest of the week • All five of the hottest places on Earth today are in Australia, with…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "4df3c88b69d41b428848",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "b32269c35016c5740cde": {
+      "id": "b32269c35016c5740cde",
+      "summary": "公开摘要显示，《Opinion: Women’s health needs more than recognition. It needs science》主要讨论：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
+      "coreJudgment": "这条信息为STAT News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "a464f1f7fe3e96b45249",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "312b0ee4cedbb247ca52": {
+      "id": "312b0ee4cedbb247ca52",
+      "summary": "公开摘要显示，《STAT+: 3 hurdles to major health care reforms that could trip up the new Congress》主要讨论：The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
+      "coreJudgment": "这条信息为STAT News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "The realities of legislating are likely to complicate Democrats' bold health care ambitions."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "379ae451b8b1603f6c2c",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "f325305e1b75a94de2d4": {
+      "id": "f325305e1b75a94de2d4",
+      "summary": "公开摘要显示，《The 2026 Stratechery Year in Review》主要讨论：The most popular and most important posts on Stratechery in 2026.",
+      "coreJudgment": "这条信息为Stratechery提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "用于建立公司和产业长期框架，关键判断仍需回到一手数据。",
+      "evidence": [
+        "The most popular and most important posts on Stratechery in 2026."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司披露与一手数据能否验证核心判断",
+        "竞争者和替代方案的变化"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "c10753b8d22648f6b9e0",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "b02d52bec78a18d04ae4": {
+      "id": "b02d52bec78a18d04ae4",
+      "summary": "目前只能确认标题《The Daily Roundup》及来源信息，尚无足够公开正文支持更具体的结论。",
+      "coreJudgment": "这条信息为The Wire China提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "公开标题：The Daily Roundup"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "cf1ce04544936edc3ed6",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "680144c52ff0073aa6ef": {
+      "id": "680144c52ff0073aa6ef",
+      "summary": "公开摘要显示，《Is It Still Worth Learning to Code in the Age of AI?》主要讨论：I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+      "coreJudgment": "这条信息为Ahead of AI提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "区分研究能力进展、工程可用性、成本曲线与商业化证据。",
+      "evidence": [
+        "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "独立基准与真实工作负载表现",
+        "推理成本、延迟和部署约束"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "97e8885c2e11b7673493",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "a6e389024dd9b4489114": {
+      "id": "a6e389024dd9b4489114",
+      "summary": "公开摘要显示，《Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap》主要讨论：Hi, I’m Sebastian Raschka.",
+      "coreJudgment": "这条信息为Ahead of AI提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "区分研究能力进展、工程可用性、成本曲线与商业化证据。",
+      "evidence": [
+        "Hi, I’m Sebastian Raschka."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "独立基准与真实工作负载表现",
+        "推理成本、延迟和部署约束"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "8d97f9d7f3a8ed325e2c",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "9db38971c887bc5f3778": {
+      "id": "9db38971c887bc5f3778",
+      "summary": "公开摘要显示，《Eiffage to acquire majority stake in Netherlands-based Baas Verkley》主要讨论：Eiffage to acquire at least 95% of Baas Verkley, a Dutch network and underground infrastructure services company.",
+      "coreJudgment": "这条信息为Energy Monitor提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注并网进度、实际通电MW、电价、设备交付和监管约束。",
+      "evidence": [
+        "Eiffage to acquire at least 95% of Baas Verkley, a Dutch network and underground infrastructure services company."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "并网、许可和实际通电进度",
+        "设备交期、电价与资本开支"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "2b9b1fd6ea9de26d3a5b",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "7d5d3a73f553ebe7281c": {
+      "id": "7d5d3a73f553ebe7281c",
+      "summary": "公开摘要显示，《3 numbers to watch in the struggle against chronic disease》主要讨论：Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
+      "coreJudgment": "这条信息为STAT News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "c1e48aebee29e4e99dd7",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "7d5cf837fe4087342711": {
+      "id": "7d5cf837fe4087342711",
+      "summary": "公开摘要显示，《Alan Behm had health insurance through his truck driving job. It failed him when he needed it most》主要讨论：Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
+      "coreJudgment": "这条信息为STAT News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "1b8f61605c3fccc0dd92",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "b188f434d6d82b0c4f54": {
+      "id": "b188f434d6d82b0c4f54",
+      "summary": "公开摘要显示，《How health insurance decides who deserves care and coverage》主要讨论：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed.",
+      "coreJudgment": "这条信息为STAT News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "90466ff2d9bdc613387f",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "7e439014fc25fdddb9ee": {
+      "id": "7e439014fc25fdddb9ee",
+      "summary": "公开摘要显示，《New vaccine tested in mice may prevent stomach cancer》主要讨论：H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
+      "coreJudgment": "这条信息为STAT News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "e52a03dffc8b9e27ca0d",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "5cfa5c33f142bb53813e": {
+      "id": "5cfa5c33f142bb53813e",
+      "summary": "公开摘要显示，《STAT’s most memorable photos of 2026》主要讨论：This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Check out our most memorable photos of…",
+      "coreJudgment": "这条信息为STAT News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Check out our most memorable photos of…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "3d0047482a04cde6643f",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "c018b81cc965bff5290a": {
+      "id": "c018b81cc965bff5290a",
+      "summary": "公开摘要显示，《Scientists show a surgery could help prosthetics feel like a natural extension of the body》主要讨论：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
+      "coreJudgment": "这条信息为STAT News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "35679dc6f423878d7bcd",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "bdc86308c02cfc8cb546": {
+      "id": "bdc86308c02cfc8cb546",
+      "summary": "目前只能确认标题《The Daily Roundup》及来源信息，尚无足够公开正文支持更具体的结论。",
+      "coreJudgment": "这条信息为The Wire China提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "公开标题：The Daily Roundup"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "e6fef93668b5ff784739",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "e2205e7f6f888c5e8be9": {
+      "id": "e2205e7f6f888c5e8be9",
+      "summary": "公开摘要显示，《Recipe Blogging Time: Khatte Chhole》主要讨论：It's time to go on the holiday blogging schedule around here - work has slowed down and relatives are starting to show up, so blogging will be sporadic around here the rest of the month. But as I often do, I will try to throw in an edible lab preparation or two. This one is not exactly typical Christmas fare, but it's a recipe that I've been making for many…",
+      "coreJudgment": "这条信息为In the Pipeline提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "It's time to go on the holiday blogging schedule around here - work has slowed down and relatives are starting to show up, so blogging will be sporadic around here the rest of the month. But as I often do, I will try to…"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "bce8cab4344f628ad95b",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "85650bbad5a985b8fc07": {
+      "id": "85650bbad5a985b8fc07",
+      "summary": "公开摘要显示，《STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas》主要讨论：U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.",
+      "coreJudgment": "这条信息为STAT News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "a0f8c9b444f5c37f0ce1",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "7bec2df7918588e116bb": {
+      "id": "7bec2df7918588e116bb",
+      "summary": "公开摘要显示，《STAT+: Money, access, power: The MEHA summit》主要讨论：Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.",
+      "coreJudgment": "这条信息为STAT News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注临床阶段、试验终点、现金跑道、交易条款与监管风险。",
+      "evidence": [
+        "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "临床终点、安全性和样本量",
+        "现金跑道、监管沟通和授权条款"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "cdc345d523fc9b6b311b",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "3a050a0ddba1a6df78dc": {
+      "id": "3a050a0ddba1a6df78dc",
+      "summary": "目前只能确认标题《The Daily Roundup》及来源信息，尚无足够公开正文支持更具体的结论。",
+      "coreJudgment": "这条信息为The Wire China提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "公开标题：The Daily Roundup"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "c4aa5d17642ed150399a",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "260a614c49b158da6458": {
+      "id": "260a614c49b158da6458",
+      "summary": "目前只能确认标题《The Missing Piece Between SRAM and HBM》及来源信息，尚无足够公开正文支持更具体的结论。",
+      "coreJudgment": "这条信息为HBM/存储提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "公开标题：The Missing Piece Between SRAM and HBM"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "仅标题",
+      "inputHash": "91b6486dc00cec708046",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "e13e821ef2b6dd416e92": {
+      "id": "e13e821ef2b6dd416e92",
+      "summary": "目前只能确认标题《The Daily Roundup》及来源信息，尚无足够公开正文支持更具体的结论。",
+      "coreJudgment": "这条信息为The Wire China提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注亚洲供应链、政策变化、交付节奏与西方信息时差。",
+      "evidence": [
+        "公开标题：The Daily Roundup"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "供应商订单、库存和交付节奏",
+        "出口限制、汇率与地缘政策"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "19ac3e3acd64eac760d0",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "4173978d5267d32c1615": {
+      "id": "4173978d5267d32c1615",
+      "summary": "公开摘要显示，《JSON Huang: an algorithm for parsing JSON on GPUs》主要讨论：Comments",
+      "coreJudgment": "这条信息为算力/芯片提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "671b993d5532c71b441c",
+      "generatedAt": "2026-12-28T05:57:16Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "81d16d8e39b27cba763c": {
+      "id": "81d16d8e39b27cba763c",
+      "summary": "公开摘要显示，《Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "195a9f52ac14146f5fb1",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "8b70ac1fff3f86238551": {
+      "id": "8b70ac1fff3f86238551",
+      "summary": "公开摘要显示，《Asahi Linux Progress Linux 7.4》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "4b898cd646b5b1d89b43",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "eca3b06772ace282c794": {
+      "id": "eca3b06772ace282c794",
+      "summary": "公开摘要显示，《He was one of the world’s most wanted men, so he bought a west African country》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "5557226e0659de129d81",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "4ec4d088a344e28f7815": {
+      "id": "4ec4d088a344e28f7815",
+      "summary": "公开摘要显示，《Model_Citizens: 40th Chaos Communication Congress》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "5fc1a1998efd9d4d26d3",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "eb6499d249109564a7d0": {
+      "id": "eb6499d249109564a7d0",
+      "summary": "公开摘要显示，《New Collision Attacks on SHA-512》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "02f65d5fbe7000ecb880",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "cc70a03630d476115b78": {
+      "id": "cc70a03630d476115b78",
+      "summary": "公开摘要显示，《New stool test detects 90% of colorectal cancer cases》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "0fc46ffb5840e451f46d",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "883936065ebde10f51d1": {
+      "id": "883936065ebde10f51d1",
+      "summary": "公开摘要显示，《Pulling up the ladder, locking down the future》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "19333ffec2cbed6927c0",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "da5d14cc009b43814c03": {
+      "id": "da5d14cc009b43814c03",
+      "summary": "公开摘要显示，《Tinyapps.org: catalog of <1.44MB software for Windows and Mac》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "2a6e1291fa5d1e09444b",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "1dc876043c4d90c7b01b": {
+      "id": "1dc876043c4d90c7b01b",
+      "summary": "公开摘要显示，《Ove-the-Air Computation Uses Interference to Crunch Data》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "edd93278b6530b8e4682",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "65f08e65b7d2c1259b96": {
+      "id": "65f08e65b7d2c1259b96",
+      "summary": "公开摘要显示，《The Fate of Classics》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "708b9b9bb2255fdee631",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "f6fb2bce9aa9c8757541": {
+      "id": "f6fb2bce9aa9c8757541",
+      "summary": "公开摘要显示，《Big Ideas 2027: Part 1》主要讨论：The biggest problems builders will tackle in 2027, according to our partners",
+      "coreJudgment": "这条信息为a16z提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注资金流向、采用速度、竞争结构与商业模式的可持续性。",
+      "evidence": [
+        "The biggest problems builders will tackle in 2027, according to our partners"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "客户采用与续约数据",
+        "融资条款、烧钱速度和后续资本需求"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "2c033e82adc01b01da28",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "f9cf7be7d59261e38424": {
+      "id": "f9cf7be7d59261e38424",
+      "summary": "公开摘要显示，《Big Ideas 2027: Part 2》主要讨论：The biggest problems builders will tackle in 2027, according to our partners",
+      "coreJudgment": "这条信息为a16z提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注资金流向、采用速度、竞争结构与商业模式的可持续性。",
+      "evidence": [
+        "The biggest problems builders will tackle in 2027, according to our partners"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "客户采用与续约数据",
+        "融资条款、烧钱速度和后续资本需求"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "aef5b580aefd951b80bc",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "5d89dd6e8865f1479cdd": {
+      "id": "5d89dd6e8865f1479cdd",
+      "summary": "公开摘要显示，《Anthropic to block Claude from being used to pretrain new AI models》主要讨论：Comments",
+      "coreJudgment": "这条信息为AI模型提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "d3808ecfe3a2cd3b7349",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "1126372afb486afe94af": {
+      "id": "1126372afb486afe94af",
+      "summary": "公开摘要显示，《Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography》主要讨论：Comments",
+      "coreJudgment": "这条信息为AI模型提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "56ae9dd955517a17d76b",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "85339fea581e6ea43448": {
+      "id": "85339fea581e6ea43448",
+      "summary": "公开摘要显示，《EY study: 58% employees say checking the output of AI agents takes more effort》主要讨论：Comments",
+      "coreJudgment": "这条信息为AI模型提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "02a4001d9624b286365d",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "ccd13fc3bfc7402d6360": {
+      "id": "ccd13fc3bfc7402d6360",
+      "summary": "公开摘要显示，《Everything I know about arithmetic tensor geometry》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "b83a1937d0ece38cdfc4",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "475398dffe8d271c772e": {
+      "id": "475398dffe8d271c772e",
+      "summary": "公开摘要显示，《Japan's smartphone act at one year: app fees fall, 4% switched browser or search》主要讨论：Comments",
+      "coreJudgment": "这条信息为亚洲供应链提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "93c0bb7242b2b9a5c288",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "9d935920de81b61ce1aa": {
+      "id": "9d935920de81b61ce1aa",
+      "summary": "公开摘要显示，《OpenAI halts AI experiment after agents begin pursuing own goals》主要讨论：Comments",
+      "coreJudgment": "这条信息为AI模型提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "fd3d305cc452d4e324be",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "37ff9987b3052cb7724d": {
+      "id": "37ff9987b3052cb7724d",
+      "summary": "公开摘要显示，《Cycles of taste - Works in Progress Magazine》主要讨论：Cycles of taste cannot explain the unpopularity of postwar building.",
+      "coreJudgment": "这条信息为Works in Progress提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "用于建立公司和产业长期框架，关键判断仍需回到一手数据。",
+      "evidence": [
+        "Cycles of taste cannot explain the unpopularity of postwar building."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司披露与一手数据能否验证核心判断",
+        "竞争者和替代方案的变化"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "5441ba0fb0a4aea1b4a3",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "6ec54648f9c6c5e71598": {
+      "id": "6ec54648f9c6c5e71598",
+      "summary": "公开摘要显示，《Why won't California burn? - Works in Progress Magazine》主要讨论：The only way to have fewer catastrophic fires is to start many more small ones, but the state won't do it.",
+      "coreJudgment": "这条信息为Works in Progress提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "用于建立公司和产业长期框架，关键判断仍需回到一手数据。",
+      "evidence": [
+        "The only way to have fewer catastrophic fires is to start many more small ones, but the state won't do it."
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司披露与一手数据能否验证核心判断",
+        "竞争者和替代方案的变化"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "abf25782d17275587c5b",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "ac53812ae5f0fcf7137c": {
+      "id": "ac53812ae5f0fcf7137c",
+      "summary": "公开摘要显示，《DotMatrix: A coding font struck dot by dot》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "dab759a5868675813df2",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "3fca9b06876d3cef01d3": {
+      "id": "3fca9b06876d3cef01d3",
+      "summary": "公开摘要显示，《I built a camera lens that works like the human eye [video]》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "48c0265f58f5f3564056",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "dff6ad56971c1a27a70a": {
+      "id": "dff6ad56971c1a27a70a",
+      "summary": "公开摘要显示，《Anthropic designed Rattle to prevent ML research》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "701db5e1221a08601955",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "ee14904d0d7c5e9a52fd": {
+      "id": "ee14904d0d7c5e9a52fd",
+      "summary": "公开摘要显示，《Anthropic's developer backlash has officially broken a GitHub record》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "df6b123011aff043c76d",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "81d7dc9b76b100bd5c32": {
+      "id": "81d7dc9b76b100bd5c32",
+      "summary": "公开摘要显示，《MIT IAP 2027》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "fdda05f7c2ef069d152f",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "eb136f499ffd724f1667": {
+      "id": "eb136f499ffd724f1667",
+      "summary": "公开摘要显示，《Multiple Bangladeshi banks suspend digital services to address cyberattack risks》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "fdaecf568f5b59b2d33a",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "55574054f7404cc5ef1a": {
+      "id": "55574054f7404cc5ef1a",
+      "summary": "公开摘要显示，《Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)》主要讨论：Comments",
+      "coreJudgment": "这条信息为Hacker News提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "高频线索只作发现入口，需回到公司、论文或监管原始来源验证。",
+      "evidence": [
+        "Comments"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "公司或监管原始披露",
+        "后续数据是否重复验证该信号"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开摘要",
+      "inputHash": "af43bc5e724ccee44c62",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
+    },
+    "7b09659bd9758940b779": {
+      "id": "7b09659bd9758940b779",
+      "summary": "目前只能确认标题《Investing in Manifest》及来源信息，尚无足够公开正文支持更具体的结论。",
+      "coreJudgment": "这条信息为a16z提供了新的研究线索，但现有公开材料不足以形成强结论。",
+      "investmentImpact": "关注资金流向、采用速度、竞争结构与商业模式的可持续性。",
+      "evidence": [
+        "公开标题：Investing in Manifest"
+      ],
+      "beneficiaries": [],
+      "pressures": [],
+      "watchItems": [
+        "客户采用与续约数据",
+        "融资条款、烧钱速度和后续资本需求"
+      ],
+      "risks": [
+        "公开材料有限，存在断章取义或信息缺失风险"
+      ],
+      "stance": "中性",
+      "confidence": "低",
+      "basis": "公开正文",
+      "inputHash": "ed319ba8eaa8e632aab8",
+      "generatedAt": "2026-12-28T05:57:17Z",
+      "provider": "extractive",
+      "model": "source-grounded-v1"
     }
   },
-  "updatedAt": "2026-12-21T05:14:52Z"
+  "updatedAt": "2026-12-28T05:57:17Z"
 }
