@@ -117,6 +117,7 @@
     const mSearch = h.match(/^#\/s\/(.*)$/);
     const mMomentum = h.match(/^#\/momentum\/(tenx|movement)$/);
     if (h === '#/news') return renderNews();
+    if (h === '#/trends') return renderTrends();
     if (h === '#/assets') return renderAssetTracker();
     if (mMomentum) return renderMomentum(mMomentum[1]);
     if (h === '#/momentum') { location.hash = '#/momentum/tenx'; return; }
@@ -1289,6 +1290,218 @@
         ${(d.errors || []).length ? `<p class="a-flag">本次抓取失败的条目（已跳过，未编造数据）：${d.errors.map((e) => `${esc(e.id)}(${esc(e.symbol)})`).join('、')}</p>` : ''}
       </details>
     `;
+  }
+
+  /* ── 视图：热门趋势追踪（每周） ── */
+  let TRENDS = null;
+  let trendsPromise = null;
+  const trendState = { group: '', stage: '', sort: 'rank', order: 1, open: '' };
+  const TREND_STAGES = ['主升', '启动', '过热', '震荡', '反弹待确认', '转弱', '退潮'];
+  const TREND_STAGE_CLASS = { 主升: 'up', 启动: 'early', 过热: 'hot', 反弹待确认: 'wait', 转弱: 'weak', 退潮: 'down' };
+  // [字段, 表头, 类型, 说明]
+  const TREND_COLUMNS = [
+    ['rank', '排名', 'rank', '综合分排名；箭头为较上周变化'],
+    ['name', '方向', 'name', '代表ETF'],
+    ['stage', '阶段', 'stage', '由均线位置与相对强度判断'],
+    ['score', '综合分', 'score', '0–100，见方法论'],
+    ['ret1w', '1周', 'pct', ''], ['ret1m', '1月', 'pct', ''], ['ret3m', '3月', 'pct', ''], ['ret6m', '6月', 'pct', ''],
+    ['rel3m', '3月相对标普', 'pct', '3个月涨幅减去SPY涨幅'],
+    ['dist50', '距50日线', 'pct', '超过15%视为过热'],
+    ['above50', '广度', 'share', '代表股中站上50日线的比例'],
+    ['rsi', 'RSI', 'num', '14日'],
+    ['upDownVol', '量价比', 'num', '50日上涨日成交量÷下跌日成交量，大于1偏买方'],
+    ['reddit', 'Reddit提及', 'int', '近24小时，ETF与代表股合计'],
+    ['weeksTop10', '连续前十', 'weeks', '含本周，最多回看13周'],
+  ];
+  const TREND_DETAIL = [
+    ['涨幅与动量', [['ret12m', '12个月', '%'], ['retYtd', '年初至今', '%'], ['mom12_1', '12–1月动量', '%'], ['accel', '相对强度加速度', '%'], ['macdHist', 'MACD柱/价格', '%']]],
+    ['相对标普500', [['rel1w', '1周', '%'], ['rel1m', '1个月', '%'], ['rel3m', '3个月', '%'], ['rel6m', '6个月', '%'], ['rsLine50', '强度线对50日均值', '%'], ['rsNewHigh', '强度线近一年新高', 'b']]],
+    ['趋势结构', [['dist20', '距20日线', '%'], ['dist50', '距50日线', '%'], ['dist200', '距200日线', '%'], ['ma50Slope', '50日线月斜率', '%'], ['goldenCross', '50日线高于200日线', 'b'], ['adx', 'ADX趋势强度', '']]],
+    ['位置与过热', [['rsi', 'RSI', ''], ['atrFrom50', '距50日线（ATR倍数）', ''], ['pctB', '布林带位置', ''], ['fromHigh', '距一年高点', '%'], ['fromLow', '距一年低点', '%']]],
+    ['资金与量能', [['volRatio', '5日/60日量比', ''], ['upDownVol', '50日量价比', ''], ['cmf', 'CMF资金流', ''], ['obvTrend', 'OBV对20日均值', ''], ['dollarVol', '日均成交额（百万美元）', '']]],
+    ['广度（代表股）', [['breadthN', '样本数', ''], ['above50', '站上50日线', 's'], ['above200', '站上200日线', 's'], ['beatSpy1m', '1个月跑赢标普', 's'], ['nearHigh', '距高点5%以内', 's'], ['medianRet1m', '1个月涨幅中位数', '%']]],
+    ['风险', [['vol20', '20日年化波动率', 's1'], ['atrPct', 'ATR/价格', '%n'], ['maxDd6m', '6个月最大回撤', '%'], ['beta', 'Beta', ''], ['corr', '与标普相关性', ''], ['efficiency', '趋势平滑度', '']]],
+    ['热度', [['reddit', 'Reddit 24小时提及', ''], ['redditPrev', '前一日提及', ''], ['rankChange1w', '排名1周变化', ''], ['rankChange4w', '排名4周变化', '']]],
+  ];
+
+  function loadTrends() {
+    if (TRENDS) return Promise.resolve(TRENDS);
+    if (!trendsPromise) {
+      trendsPromise = fetch('trend_tracker.json', { cache: 'no-store' })
+        .then((response) => {
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return response.json();
+        })
+        .then((data) => (TRENDS = data))
+        .finally(() => { trendsPromise = null; });
+    }
+    return trendsPromise;
+  }
+
+  function trendValue(value, unit) {
+    if (value === null || value === undefined) return '<span class="a-na">—</span>';
+    if (unit === '%') return fmtPct(value, 1);
+    if (unit === '%n' || unit === 's1') return `${value.toFixed(1)}%`;
+    if (unit === 's') return `${value.toFixed(0)}%`;
+    if (unit === 'b') return value ? '是' : '否';
+    return esc(value);
+  }
+  function trendStage(stage) { return `<span class="t-stage ${TREND_STAGE_CLASS[stage] || ''}">${esc(stage)}</span>`; }
+  function trendMove(value) {
+    if (value === null || value === undefined) return '<small>新</small>';
+    if (value === 0) return '<small>—</small>';
+    return `<small class="${value > 0 ? 'positive' : 'negative'}">${value > 0 ? '↑' : '↓'}${Math.abs(value)}</small>`;
+  }
+  function trendCell(row, [key, , type]) {
+    const value = row[key];
+    if (type === 'rank') return `<td class="rank-cell"><strong>${value}</strong>${trendMove(row.rankChange1w)}</td>`;
+    if (type === 'name') return `<td class="t-name"><button type="button" aria-expanded="${trendState.open === row.symbol}">${esc(row.name)}</button><small>${esc(row.symbol)} · ${esc(row.group)}</small></td>`;
+    if (type === 'stage') return `<td>${trendStage(value)}</td>`;
+    if (type === 'score') return `<td><strong class="score-pill ${value >= 70 ? 'high' : value >= 45 ? 'mid' : 'low'}">${value.toFixed(0)}</strong></td>`;
+    if (type === 'pct') return `<td>${trendValue(value, '%')}</td>`;
+    if (type === 'share') return `<td>${trendValue(value, 's')}</td>`;
+    if (type === 'weeks') return `<td>${value ? `${value}周` : '<span class="a-na">—</span>'}</td>`;
+    return `<td>${trendValue(value, '')}</td>`;
+  }
+
+  /* 排名走势：第1名在上方 */
+  function trendRankChart(row, total, dates) {
+    const n = row.rankHistory.length;
+    const x = (i) => (6 + i / Math.max(1, n - 1) * 268).toFixed(1);
+    const y = (rank) => (8 + (rank - 1) / Math.max(1, total - 1) * 64).toFixed(1);
+    const points = row.rankHistory.map((rank, i) => (rank ? `${x(i)},${y(rank)}` : null)).filter(Boolean);
+    const dots = row.rankHistory.map((rank, i) => (rank ? `<circle cx="${x(i)}" cy="${y(rank)}" r="3"><title>${esc(dates[i])}：第${rank}名</title></circle>` : '')).join('');
+    return `<svg class="t-rank-chart" viewBox="0 0 280 80" role="img" aria-label="近${n}周排名走势，当前第${row.rank}名"><line x1="6" x2="274" y1="${y(10)}" y2="${y(10)}"/><polyline points="${points.join(' ')}"/>${dots}</svg>`;
+  }
+
+  function trendDetail(row, d) {
+    const stats = TREND_DETAIL.map(([title, items]) => `
+      <section><h4>${title}</h4><dl>${items.map(([key, label, unit]) => `<div><dt>${label}</dt><dd>${trendValue(row[key], unit)}</dd></div>`).join('')}</dl></section>`).join('');
+    const labels = { momentum: '动量与相对强度', trend: '趋势结构', breadth: '广度', flow: '资金量能', quality: '平滑度' };
+    const scores = Object.entries(row.scores).map(([key, value]) => `<span>${labels[key]}（${d.weights[key]}%）<strong>${value === null ? '—' : value}</strong></span>`).join('');
+    const leaders = row.leaders.length
+      ? `<div class="t-leaders">${row.leaders.map((x) => `<span><b>${esc(x.symbol)}</b> 3月 ${fmtPct(x.ret3m, 0)}</span>`).join('')}</div>`
+      : '<p class="a-note">该方向未设代表股，广度不参与评分。</p>';
+    return `<tr class="t-detail"><td colspan="${TREND_COLUMNS.length}"><div class="t-detail-body">
+      <p class="t-action">${trendStage(row.stage)} ${esc(row.action)}${row.prevStage && row.prevStage !== row.stage ? `<small>（上周：${esc(row.prevStage)}）</small>` : ''}</p>
+      <div class="t-charts">
+        <figure><figcaption>近6个月价格</figcaption>${sparkline(row.spark).replace('近60日价格走势', '近6个月价格走势')}</figure>
+        <figure><figcaption>近${row.rankHistory.length}周排名（虚线为第10名）</figcaption>${trendRankChart(row, d.themes.length, d.weekDates)}</figure>
+      </div>
+      <div class="t-scores">${scores}</div>
+      <div class="t-stats">${stats}</div>
+      <h4>代表股（按3个月相对强度排序）</h4>${leaders}
+    </div></td></tr>`;
+  }
+
+  function trendRows(d) {
+    const key = trendState.sort;
+    const rank = (row) => (key === 'stage' ? TREND_STAGES.indexOf(row.stage) : row[key]);
+    const list = d.themes
+      .filter((x) => (!trendState.group || x.group === trendState.group) && (!trendState.stage || x.stage === trendState.stage))
+      .sort((a, b) => {
+        const x = rank(a), y = rank(b);
+        if (x === y) return a.rank - b.rank;
+        if (x === null || x === undefined) return 1;
+        if (y === null || y === undefined) return -1;
+        return (typeof x === 'string' ? x.localeCompare(y, 'zh-CN') : x - y) * trendState.order;
+      });
+    if (!list.length) return `<tr><td class="empty-cell" colspan="${TREND_COLUMNS.length}">本周没有符合条件的方向。</td></tr>`;
+    return list.map((row) => `<tr class="t-row" data-symbol="${esc(row.symbol)}">${TREND_COLUMNS.map((c) => trendCell(row, c)).join('')}</tr>${trendState.open === row.symbol ? trendDetail(row, d) : ''}`).join('');
+  }
+
+  function renderTrends() {
+    setTab('trends');
+    $main.classList.add('wide');
+    if (!TRENDS) {
+      $main.innerHTML = '<div class="loading">正在加载热门趋势…</div>';
+      loadTrends()
+        .then(() => { if (location.hash === '#/trends') renderTrends(); })
+        .catch(() => { if (location.hash === '#/trends') $main.innerHTML = '<div class="empty">趋势数据加载失败，请联网后重试。</div>'; });
+      return;
+    }
+    const d = TRENDS, market = d.regime;
+    const count = (stage) => d.themes.filter((x) => x.stage === stage).length;
+    const groups = [...new Set(d.themes.map((x) => x.group))];
+    const options = (list, all, selected) => `<option value="">${all}</option>${list.map((x) => `<option ${x === selected ? 'selected' : ''}>${esc(x)}</option>`).join('')}`;
+    const ageDays = (Date.now() - new Date(d.generatedAt)) / 864e5;
+    $main.innerHTML = `
+      <section class="momentum-hero">
+        <div><p class="eyebrow">WEEKLY TREND MAP</p><h1>热门趋势追踪</h1>
+        <p>每周比较${d.themes.length}个行业、主题、国家与资产方向，找出正在领先的趋势，并区分刚启动、可跟随、已过热和已退潮。</p></div>
+        <div class="momentum-asof"><span>行情截至（美股收盘）</span><strong>${esc(d.asOf)}</strong><small>${esc(formatGeneratedAt(d.generatedAt))}</small><small>每周五更新（目标新加坡时间18:00前）</small></div>
+      </section>
+      ${ageDays > 9 ? `<p class="t-stale">注意：数据已超过${Math.floor(ageDays)}天未更新，请勿当作本周结论。</p>` : ''}
+      <div class="momentum-kpis">
+        <div><span>市场环境</span><strong class="${market.label === '进攻' ? 'positive' : market.label === '防守' ? 'negative' : ''}">${esc(market.label)}</strong><small>${market.passed}/${market.total}项信号偏多</small></div>
+        <div><span>主升 / 启动</span><strong>${count('主升')} / ${count('启动')}</strong><small>可跟随 / 早期信号</small></div>
+        <div><span>过热</span><strong>${count('过热')}</strong><small>强势但不宜追高</small></div>
+        <div><span>通过强势筛选的个股</span><strong>${d.stockPassing}/${d.stockPool}</strong><small>均线多头且1、3、6个月均跑赢标普</small></div>
+      </div>
+
+      <section class="t-panel"><h2>本周结论</h2><ul>${d.headlines.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>
+
+      <div class="momentum-resultbar"><span>点击任一方向查看全部指标、排名走势与代表股；点击表头排序</span></div>
+      <div class="t-filters">
+        <label>类别<select id="t-group">${options(groups, '全部类别', trendState.group)}</select></label>
+        <label>阶段<select id="t-stage">${options(TREND_STAGES, '全部阶段', trendState.stage)}</select></label>
+      </div>
+      <div class="momentum-table-wrap"><table class="momentum-table full-schema t-table">
+        <thead><tr>${TREND_COLUMNS.map(([key, label, , hint]) => `<th data-key="${key}" title="${esc(hint)}" tabindex="0">${label}</th>`).join('')}</tr></thead>
+        <tbody id="t-body"></tbody></table></div>
+
+      <section class="t-panel"><h2>市场环境信号</h2><div class="t-signals">
+        ${market.signals.map((s) => `<div class="${s.ok === null ? '' : s.ok ? 'ok' : 'bad'}"><span>${esc(s.name)}</span><strong>${s.ok === null ? '' : s.ok ? '✓ ' : '✗ '}${esc(s.value)}</strong><small>${esc(s.why)}</small></div>`).join('')}
+        ${market.context.map((s) => `<div><span>${esc(s.name)}</span><strong>${esc(s.value)}</strong><small>${esc(s.change)}（仅供参考，不计分）</small></div>`).join('')}
+      </div></section>
+
+      <section class="t-panel"><h2>强势个股</h2>
+        <p class="a-note">从${d.stockPool}只代表股中筛选：价格高于50日与200日线、50日线高于200日线，且1、3、6个月均跑赢标普500。按平均超额涨幅排序，显示前${d.stockLeaders.length}只。</p>
+        <div class="momentum-table-wrap"><table class="momentum-table full-schema t-stocks">
+          <thead><tr><th>代码</th><th>所属方向</th><th>平均超额</th><th>1周</th><th>1月</th><th>3月</th><th>6月</th><th>距50日线</th><th>RSI</th><th>距高点</th><th>量价比</th><th>提示</th></tr></thead>
+          <tbody>${d.stockLeaders.map((x) => `<tr><td><strong class="symbol">${esc(x.symbol)}</strong></td><td>${esc(x.themes.join('、'))}</td><td>${fmtPct(x.strength, 1)}</td><td>${fmtPct(x.ret1w, 1)}</td><td>${fmtPct(x.ret1m, 1)}</td><td>${fmtPct(x.ret3m, 1)}</td><td>${fmtPct(x.ret6m, 1)}</td><td>${fmtPct(x.dist50, 1)}</td><td>${trendValue(x.rsi, '')}</td><td>${fmtPct(x.fromHigh, 1)}</td><td>${trendValue(x.upDownVol, '')}</td><td>${x.dist50 >= 15 ? trendStage('过热') : ''}</td></tr>`).join('')}</tbody>
+        </table></div></section>
+
+      <details class="momentum-method" open><summary>方法论、阶段定义与局限</summary>
+        <p><strong>综合分</strong> = 动量与相对强度${d.weights.momentum}% + 趋势结构${d.weights.trend}% + 代表股广度${d.weights.breadth}% + 资金量能${d.weights.flow}% + 平滑度${d.weights.quality}%。没有广度或成交量数据的方向，按其余部分重新加权。Reddit热度只用于观察拥挤程度，不计分。</p>
+        <p><strong>主升</strong>：价格高于50日与200日线、50日线高于200日线，且1、3、6个月均跑赢标普。<strong>启动</strong>：站上两条均线，近1个月跑赢且在加速，但其他条件未全满足。<strong>过热</strong>：高于50日线15%以上，或RSI达到80且高于50日线5%以上。<strong>震荡</strong>：站上均线但没有明显领先。<strong>反弹待确认</strong>：高于50日线但仍低于200日线，近1个月跑赢。<strong>转弱</strong>：跌破50日线但仍高于200日线。<strong>退潮</strong>：两条均线都跌破。</p>
+        <p><strong>历史排名</strong>用当时已有的价格重新计算；代表股名单是现在选定的，因此过去的广度可能偏乐观。</p>
+        <p><strong>局限</strong>：权重与阈值是人工设定，未经回测。代表股由人工挑选，并非ETF完整成分。盈利预测调整、ETF资金净流入、期权持仓、做空比例和新闻热度没有找到可稳定、合规自动获取的免费来源，因此未纳入。动量策略可能突然反转。</p>
+        <p><strong>来源</strong>：<a href="https://finance.yahoo.com/" target="_blank" rel="noopener">Yahoo Finance</a>（复权日线）、<a href="https://apewisdom.io/" target="_blank" rel="noopener">ApeWisdom</a>（Reddit提及）。仅供研究，不构成投资建议。</p>
+        ${d.warnings.length ? `<p class="a-flag">本次未取得数据：${d.warnings.map(esc).join('；')}</p>` : ''}
+      </details>`;
+
+    const body = document.getElementById('t-body');
+    const draw = () => {
+      body.innerHTML = trendRows(d);
+      $main.querySelectorAll('.t-table th').forEach((th) => {
+        const active = th.dataset.key === trendState.sort;
+        th.classList.toggle('sorted', active);
+        th.setAttribute('aria-sort', active ? (trendState.order > 0 ? 'ascending' : 'descending') : 'none');
+      });
+    };
+    body.addEventListener('click', (event) => {
+      const row = event.target.closest('.t-row');
+      if (!row) return;
+      trendState.open = trendState.open === row.dataset.symbol ? '' : row.dataset.symbol;
+      draw();
+      const button = body.querySelector(`[data-symbol="${cssEsc(row.dataset.symbol)}"] button`);
+      if (button) button.focus({ preventScroll: true });
+    });
+    const sortBy = (key) => {
+      if (trendState.sort === key) trendState.order *= -1;
+      else { trendState.sort = key; trendState.order = ['rank', 'name', 'stage'].includes(key) ? 1 : -1; }
+      draw();
+    };
+    $main.querySelectorAll('.t-table th').forEach((th) => {
+      th.addEventListener('click', () => sortBy(th.dataset.key));
+      th.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); sortBy(th.dataset.key); }
+      });
+    });
+    document.getElementById('t-group').addEventListener('change', (event) => { trendState.group = event.target.value; draw(); });
+    document.getElementById('t-stage').addEventListener('change', (event) => { trendState.stage = event.target.value; draw(); });
+    draw();
   }
 
   function esc(s) {

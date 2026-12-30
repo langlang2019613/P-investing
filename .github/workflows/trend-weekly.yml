@@ -1,0 +1,57 @@
+name: Weekly trend tracker
+
+on:
+  schedule:
+    # Target: ready by Friday 18:00 Singapore (10:00 UTC), using Thursday's US close.
+    # GitHub starts scheduled jobs in this repository hours late, so earlier attempts
+    # are scheduled too. The first success publishes; later ones skip.
+    - cron: "17 2 * * 5"   # Friday 10:17 Singapore
+    - cron: "17 6 * * 5"   # Friday 14:17 Singapore
+    - cron: "0 10 * * 5"   # Friday 18:00 Singapore
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-trend-tracker
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test indicator logic
+        run: python tools/test_trend_tracker.py
+
+      - name: Generate trend tracker
+        run: python tools/trend_tracker.py ${{ github.event_name == 'schedule' && '--skip-if-current' || '' }}
+
+      - name: Validate generated data
+        run: |
+          python -m json.tool data/trend_tracker/history.json >/dev/null
+          python -c "import json; d=json.load(open('docs/trend_tracker.json')); assert len(d['themes']) >= 50 and d['regime']['total'] >= 10"
+
+      - name: Commit and publish when data changed
+        run: |
+          git add docs/trend_tracker.json data/trend_tracker/history.json
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: refresh weekly trend tracker"
+          git pull --rebase origin main
+          git push

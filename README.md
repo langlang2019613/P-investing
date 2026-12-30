@@ -92,6 +92,17 @@ python build.py
 
 自动抓取包括 GPU 云报价、SEC 财务数据、OpenRouter 模型目录、Hugging Face 下载量、GitHub 开源项目和市场风险指标。电话会中的 CapEx 指引、RPO、付费席位、HBM 长约、大集群真实成交价和通电 MW 保留为人工复核项；来源失效时会在周报中明确标记，不静默填充未知数据。
 
+## 热门趋势每周追踪
+
+导航中的“热门趋势追踪”（`#/trends`）每周比较行业、主题、国家和资产方向，给出综合分、阶段、市场环境、排名变化与强势个股。方向与代表股名单在 `tools/trend_universe.json`，计算在 `tools/trend_tracker.py`（仅用标准库），测试在 `tools/test_trend_tracker.py`。
+
+`.github/workflows/trend-weekly.yml` 的目标是每周五新加坡时间 18:00 前完成，使用周四美股收盘数据。GitHub 的定时任务经常延迟数小时，因此当天安排三次启动：第一次成功即发布，其余自动跳过。基准或超过一成方向缺数据时任务失败，网站保留上一期。每期结果存于 `data/trend_tracker/history.json`。
+
+```
+python tools/test_trend_tracker.py
+python tools/trend_tracker.py
+```
+
 ## 动量追踪每日更新
 
 网站导航提供两个独立入口：“10倍股雷达”和“动量移动追踪”。前者完整呈现 33 项增长、质量、估值、催化和结论指标，后者完整呈现 51 项现货、期权、期限、Gamma、波动和结论指标。页面支持代码/公司搜索、行业与信号筛选、分数/市值/估值/增速阈值、全字段排序、分页、行级明细和全字段 CSV 导出。

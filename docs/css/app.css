@@ -542,3 +542,52 @@ mark { background: rgba(212, 175, 55, .3); color: var(--gold); border-radius: 3p
 .a-corr-table th, .a-corr-table td { border: 1px solid var(--line); padding: 5px 8px; text-align: center; }
 .a-corr-head { background: var(--panel2); color: var(--text); font-weight: 600; text-align: left !important; position: sticky; left: 0; z-index: 1; }
 .a-corr-cell { color: var(--text); }
+
+/* 热门趋势追踪 */
+.t-panel { margin: 14px 0; padding: 15px 17px; background: var(--panel); border: 1px solid var(--line); border-radius: 9px; }
+.t-panel h2 { margin: 0 0 9px; font-size: 16px; color: #e3ca74; }
+.t-panel ul { margin: 0; padding-left: 19px; font-size: 14px; line-height: 1.75; }
+.t-stale { margin: 12px 0; padding: 10px 14px; border: 1px solid var(--neg); border-radius: 8px; color: #f2a3a3; }
+.t-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+.t-filters label { color: var(--muted); font-size: 12px; }
+.t-filters select { display: block; min-width: 140px; height: 38px; margin-top: 4px; padding: 0 10px; border: 1px solid #30384a; border-radius: 6px; background: #0d1118; color: var(--text); font: inherit; font-size: 13px; }
+.momentum-table.t-table { min-width: 1120px; }
+.momentum-table.t-stocks { min-width: 980px; }
+.momentum-table.t-table th:nth-child(2), .momentum-table.t-table td.t-name,
+.momentum-table.t-stocks th:nth-child(-n+2), .momentum-table.t-stocks td:nth-child(-n+2) { text-align: left; }
+.t-row { cursor: pointer; }
+.t-row:hover { background: #191f2b; }
+.t-name button { padding: 0; border: 0; background: none; color: var(--text); font: inherit; font-weight: 600; font-size: 13px; cursor: pointer; }
+.t-stage { display: inline-block; padding: 2px 9px; border: 1px solid currentColor; border-radius: 11px; color: #a8b0bf; font-size: 11px; white-space: nowrap; }
+.t-stage.up { color: #65dc90; }
+.t-stage.early { color: #78aefc; }
+.t-stage.hot { color: #f59e4c; }
+.t-stage.wait { color: #d9c36a; }
+.t-stage.weak, .t-stage.down { color: #ef8888; }
+.momentum-table.t-table .t-detail > td { padding: 0; text-align: left; white-space: normal; background: #0e121a; }
+.t-detail-body { position: sticky; left: 0; box-sizing: border-box; width: min(100%, calc(100vw - 48px)); padding: 16px 18px; }
+.t-detail-body h4 { margin: 0 0 6px; color: #e3ca74; font-size: 12px; }
+.t-action { margin-bottom: 12px; font-size: 13.5px; }
+.momentum-table .t-action small { display: inline; font-size: 12px; }
+.t-charts { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 12px; }
+.t-charts figure { flex: 1 1 240px; max-width: 420px; margin: 0; }
+.t-charts figcaption { color: var(--muted); font-size: 11px; }
+.t-charts svg { display: block; width: 100%; height: 90px; }
+.t-rank-chart line { stroke: #4a5468; stroke-dasharray: 3 4; }
+.t-rank-chart polyline { fill: none; stroke: #78aefc; stroke-width: 2; }
+.t-rank-chart circle { fill: #78aefc; }
+.t-scores, .t-leaders { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+.t-scores span, .t-leaders > span { padding: 4px 9px; border: 1px solid #293141; border-radius: 6px; color: #a7afbd; font-size: 12px; }
+.t-scores strong { margin-left: 6px; color: #f0d369; }
+.t-leaders b { color: #78aefc; }
+.t-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px 20px; margin-bottom: 14px; }
+.t-stats dl { margin: 0; }
+.t-stats dl div { display: flex; justify-content: space-between; gap: 10px; padding: 3px 0; border-bottom: 1px dotted #2a3140; font-size: 12px; }
+.t-stats dt { color: var(--muted); }
+.t-stats dd { margin: 0; }
+.t-signals { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 9px; }
+.t-signals > div { padding: 9px 12px; border: 1px solid #293141; border-radius: 7px; background: #0f141c; }
+.t-signals span, .t-signals small { display: block; color: var(--muted); font-size: 11.5px; }
+.t-signals strong { font-size: 14px; }
+.t-signals .ok strong { color: #65dc90; }
+.t-signals .bad strong { color: #ef8888; }

@@ -55,7 +55,7 @@ self.addEventListener('fetch', (e) => {
   if (url.origin !== location.origin) return;
 
   // 动态 JSON: 网络优先（拿最新内容），成功则更新缓存；失败回退缓存（离线可用）
-  if (url.pathname.endsWith('/data.json') || url.pathname.endsWith('/momentum.json') || url.pathname.endsWith('/news_tracker.json') || url.pathname.endsWith('/asset_tracker.json')) {
+  if (url.pathname.endsWith('/data.json') || url.pathname.endsWith('/momentum.json') || url.pathname.endsWith('/news_tracker.json') || url.pathname.endsWith('/asset_tracker.json') || url.pathname.endsWith('/trend_tracker.json')) {
     e.respondWith(
       fetch(e.request)
         .then((res) => {
