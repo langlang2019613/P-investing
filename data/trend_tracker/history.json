@@ -1364,6 +1364,461 @@
      "price": 27.3
     }
    ]
+  },
+  {
+   "asOf": "2026-12-31",
+   "generatedAt": "2027-01-01T09:47:38+00:00",
+   "regime": "防守",
+   "themes": [
+    {
+     "symbol": "CIBR",
+     "rank": 1,
+     "score": 97.8,
+     "stage": "过热",
+     "price": 122.77
+    },
+    {
+     "symbol": "UUP",
+     "rank": 2,
+     "score": 82.6,
+     "stage": "主升",
+     "price": 30.12
+    },
+    {
+     "symbol": "IHI",
+     "rank": 3,
+     "score": 77.4,
+     "stage": "主升",
+     "price": 56.79
+    },
+    {
+     "symbol": "XLRE",
+     "rank": 4,
+     "score": 77.4,
+     "stage": "主升",
+     "price": 43.7
+    },
+    {
+     "symbol": "XLE",
+     "rank": 5,
+     "score": 76.1,
+     "stage": "主升",
+     "price": 62.74
+    },
+    {
+     "symbol": "SKYY",
+     "rank": 6,
+     "score": 75.7,
+     "stage": "主升",
+     "price": 162.32
+    },
+    {
+     "symbol": "XLC",
+     "rank": 7,
+     "score": 74.7,
+     "stage": "启动",
+     "price": 113.92
+    },
+    {
+     "symbol": "XLV",
+     "rank": 8,
+     "score": 67.4,
+     "stage": "转弱",
+     "price": 179.66
+    },
+    {
+     "symbol": "IGV",
+     "rank": 9,
+     "score": 67.2,
+     "stage": "主升",
+     "price": 104.72
+    },
+    {
+     "symbol": "XLP",
+     "rank": 10,
+     "score": 63.1,
+     "stage": "转弱",
+     "price": 87.88
+    },
+    {
+     "symbol": "ITA",
+     "rank": 11,
+     "score": 62.7,
+     "stage": "反弹待确认",
+     "price": 73.43
+    },
+    {
+     "symbol": "INDA",
+     "rank": 12,
+     "score": 59.7,
+     "stage": "转弱",
+     "price": 51.09
+    },
+    {
+     "symbol": "CPER",
+     "rank": 13,
+     "score": 58.1,
+     "stage": "反弹待确认",
+     "price": 35.84
+    },
+    {
+     "symbol": "XLY",
+     "rank": 14,
+     "score": 56.2,
+     "stage": "转弱",
+     "price": 116.83
+    },
+    {
+     "symbol": "XLF",
+     "rank": 15,
+     "score": 55.0,
+     "stage": "转弱",
+     "price": 54.9
+    },
+    {
+     "symbol": "EWJ",
+     "rank": 16,
+     "score": 54.0,
+     "stage": "退潮",
+     "price": 89.45
+    },
+    {
+     "symbol": "USO",
+     "rank": 17,
+     "score": 52.7,
+     "stage": "转弱",
+     "price": 136.25
+    },
+    {
+     "symbol": "AIQ",
+     "rank": 18,
+     "score": 51.9,
+     "stage": "反弹待确认",
+     "price": 55.12
+    },
+    {
+     "symbol": "XLB",
+     "rank": 19,
+     "score": 51.8,
+     "stage": "退潮",
+     "price": 48.92
+    },
+    {
+     "symbol": "XLU",
+     "rank": 20,
+     "score": 51.7,
+     "stage": "退潮",
+     "price": 42.62
+    },
+    {
+     "symbol": "DTCR",
+     "rank": 21,
+     "score": 50.3,
+     "stage": "退潮",
+     "price": 22.65
+    },
+    {
+     "symbol": "XBI",
+     "rank": 22,
+     "score": 48.1,
+     "stage": "转弱",
+     "price": 152.01
+    },
+    {
+     "symbol": "TLT",
+     "rank": 23,
+     "score": 47.5,
+     "stage": "退潮",
+     "price": 77.79
+    },
+    {
+     "symbol": "PAVE",
+     "rank": 24,
+     "score": 47.4,
+     "stage": "退潮",
+     "price": 51.47
+    },
+    {
+     "symbol": "VGK",
+     "rank": 25,
+     "score": 47.3,
+     "stage": "退潮",
+     "price": 83.82
+    },
+    {
+     "symbol": "XLI",
+     "rank": 26,
+     "score": 46.3,
+     "stage": "退潮",
+     "price": 165.39
+    },
+    {
+     "symbol": "MCHI",
+     "rank": 27,
+     "score": 44.9,
+     "stage": "退潮",
+     "price": 47.33
+    },
+    {
+     "symbol": "GRID",
+     "rank": 28,
+     "score": 44.7,
+     "stage": "退潮",
+     "price": 157.8
+    },
+    {
+     "symbol": "UFO",
+     "rank": 29,
+     "score": 44.0,
+     "stage": "反弹待确认",
+     "price": 40.22
+    },
+    {
+     "symbol": "OIH",
+     "rank": 30,
+     "score": 42.8,
+     "stage": "退潮",
+     "price": 347.71
+    },
+    {
+     "symbol": "IYT",
+     "rank": 31,
+     "score": 42.2,
+     "stage": "退潮",
+     "price": 79.03
+    },
+    {
+     "symbol": "XLK",
+     "rank": 32,
+     "score": 41.6,
+     "stage": "退潮",
+     "price": 162.99
+    },
+    {
+     "symbol": "REMX",
+     "rank": 33,
+     "score": 40.6,
+     "stage": "反弹待确认",
+     "price": 48.38
+    },
+    {
+     "symbol": "XOP",
+     "rank": 34,
+     "score": 39.7,
+     "stage": "退潮",
+     "price": 165.96
+    },
+    {
+     "symbol": "MOO",
+     "rank": 35,
+     "score": 38.8,
+     "stage": "退潮",
+     "price": 77.39
+    },
+    {
+     "symbol": "BOTZ",
+     "rank": 36,
+     "score": 38.5,
+     "stage": "退潮",
+     "price": 30.86
+    },
+    {
+     "symbol": "XRT",
+     "rank": 37,
+     "score": 38.4,
+     "stage": "退潮",
+     "price": 82.68
+    },
+    {
+     "symbol": "KWEB",
+     "rank": 38,
+     "score": 37.3,
+     "stage": "退潮",
+     "price": 21.72
+    },
+    {
+     "symbol": "QTUM",
+     "rank": 39,
+     "score": 35.8,
+     "stage": "退潮",
+     "price": 124.41
+    },
+    {
+     "symbol": "GDX",
+     "rank": 40,
+     "score": 35.5,
+     "stage": "退潮",
+     "price": 75.06
+    },
+    {
+     "symbol": "EWS",
+     "rank": 41,
+     "score": 33.1,
+     "stage": "退潮",
+     "price": 26.91
+    },
+    {
+     "symbol": "JETS",
+     "rank": 42,
+     "score": 33.0,
+     "stage": "退潮",
+     "price": 27.1
+    },
+    {
+     "symbol": "COPX",
+     "rank": 43,
+     "score": 32.1,
+     "stage": "退潮",
+     "price": 62.87
+    },
+    {
+     "symbol": "GLD",
+     "rank": 44,
+     "score": 31.6,
+     "stage": "退潮",
+     "price": 326.88
+    },
+    {
+     "symbol": "SIL",
+     "rank": 45,
+     "score": 30.4,
+     "stage": "退潮",
+     "price": 68.07
+    },
+    {
+     "symbol": "EEM",
+     "rank": 46,
+     "score": 30.2,
+     "stage": "退潮",
+     "price": 56.42
+    },
+    {
+     "symbol": "KSA",
+     "rank": 47,
+     "score": 28.7,
+     "stage": "退潮",
+     "price": 33.45
+    },
+    {
+     "symbol": "NLR",
+     "rank": 48,
+     "score": 28.5,
+     "stage": "退潮",
+     "price": 82.86
+    },
+    {
+     "symbol": "LIT",
+     "rank": 49,
+     "score": 28.2,
+     "stage": "退潮",
+     "price": 55.54
+    },
+    {
+     "symbol": "EWZ",
+     "rank": 50,
+     "score": 27.9,
+     "stage": "退潮",
+     "price": 29.91
+    },
+    {
+     "symbol": "TAN",
+     "rank": 51,
+     "score": 26.9,
+     "stage": "退潮",
+     "price": 37.69
+    },
+    {
+     "symbol": "URA",
+     "rank": 52,
+     "score": 26.5,
+     "stage": "退潮",
+     "price": 29.76
+    },
+    {
+     "symbol": "ETHA",
+     "rank": 53,
+     "score": 26.3,
+     "stage": "退潮",
+     "price": 35.85
+    },
+    {
+     "symbol": "DBA",
+     "rank": 54,
+     "score": 26.1,
+     "stage": "退潮",
+     "price": 25.43
+    },
+    {
+     "symbol": "EWY",
+     "rank": 55,
+     "score": 23.3,
+     "stage": "退潮",
+     "price": 123.33
+    },
+    {
+     "symbol": "JEDI",
+     "rank": 56,
+     "score": 23.2,
+     "stage": "退潮",
+     "price": 18.02
+    },
+    {
+     "symbol": "EWT",
+     "rank": 57,
+     "score": 23.0,
+     "stage": "退潮",
+     "price": 75.22
+    },
+    {
+     "symbol": "SMH",
+     "rank": 58,
+     "score": 22.4,
+     "stage": "退潮",
+     "price": 431.04
+    },
+    {
+     "symbol": "SLV",
+     "rank": 59,
+     "score": 21.5,
+     "stage": "退潮",
+     "price": 38.03
+    },
+    {
+     "symbol": "ITB",
+     "rank": 60,
+     "score": 20.7,
+     "stage": "退潮",
+     "price": 80.91
+    },
+    {
+     "symbol": "UNG",
+     "rank": 61,
+     "score": 19.3,
+     "stage": "退潮",
+     "price": 8.76
+    },
+    {
+     "symbol": "FINX",
+     "rank": 62,
+     "score": 17.2,
+     "stage": "退潮",
+     "price": 21.3
+    },
+    {
+     "symbol": "IBIT",
+     "rank": 63,
+     "score": 14.7,
+     "stage": "退潮",
+     "price": 27.86
+    },
+    {
+     "symbol": "KRE",
+     "rank": 64,
+     "score": 13.6,
+     "stage": "退潮",
+     "price": 59.86
+    }
+   ]
   }
  ]
 }
